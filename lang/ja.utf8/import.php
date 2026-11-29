@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-11-13 17:35:12 UTC
+ * @updated    2026-11-29 23:06:00 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -27,7 +27,7 @@ $string['importartefactsprogress'] = 'アーティファクトのインポート
 $string['importfooter'] = 'フッタのインポート';
 $string['importviews'] = 'ページのインポート';
 $string['importviewsprogress'] = 'ページのインポート: %s/%s';
-$string['importportfoliodescription1'] = 'あなたにエクスポートZIPファイルがある場合、ここで別のMaharaサイトからあなたのポートフォリオコンテンツをインポートできます。ファイルをアップロードした後、どのコンテンツをあなたのアカウントに追加するか決定できます。';
+$string['importportfoliodescription1'] = '別のMaharaサイトからエクスポートZIPファイルをアップロードした後、ポートフォリオコンテンツをインポートしてください。';
 $string['uploadexportzipfile'] = 'あなたのエクスポートZIPファイルをアップロードする';
 $string['importyourportfolio'] = 'コンテンツをインポートする';
 $string['index_help'] = '<h1>ポートフォリオをインポートする</h1><p>ZIPファイル全体 (Leap2Aファイルだけでなく) をアップロードして別のMaharaサイトからのLeap2Aポートフォリオをインポートします。インポート中、あなたのアカウントに追加するコンテンツおよび無視するコンテンツを選択できます。あなたのコンテンツを含むHTMLファイルは無視されます。</p>';

@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2025-03-17 02:08:15 UTC
+ * @updated    2026-11-29 22:48:44 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -27,7 +27,7 @@ $string['gdfreetypenotloaded'] = 'あなたのサーバ設定のGD拡張モジ�
 $string['sessionextensionnotloaded'] = 'あなたのサーバ設定にはsession拡張モジュールが含まれていません。人のログインをサポートするためMaharaではこのモジュールを必要とします。このモジュールがphp.iniに設定されているか確認してください。インストールされていない場合、インストールしてください。';
 $string['curllibrarynotinstalled'] = 'あなたのサーバ設定にはcURL拡張モジュールが含まれていません。Moodleインテグレーションおよび外部フィードを検索するためMaharaではこのモジュールを必要とします。このモジュールがphp.iniに設定されているか確認してください。インストールされていない場合、インストールしてください。';
 $string['intlextensionnotloaded'] = 'あなたのサーバ設定にはPHP intl拡張モジュールが含まれていません。Maharaは言語ロケールに関連する情報を構文解析するためこの拡張モジュールを必要とします。';
-$string['pdo_sqliteextensionnotloaded'] = 'あなたのサーバ設定にはPHP pdo_sqllite拡張モジュールが含まれていません。あなたのMaharaをアイデンティティプロバイダとして動作させたい場合、MaharaはOIDCのためこの拡張モジュールを必要とします。pdo_sqlliteをインストールした後、あなたのサーバで「make ssphpoidc」を実行してください。';
+$string['pdo_sqliteextensionnotloaded'] = 'PHP「pdo_sqlite」拡張機能がインストールされていません。アイデンティティプロバイダとして実行する場合、MaharaはOIDCのためにこれを必要とします。インストールが完了後、サーバで「make ssphpoidc」を実行してください。';
 $string['registerglobals'] = 'あなたは危険なPHP設定「register_globals」をonにしています。Maharaはこの問題の対処を試みますが設定変更を強くお勧めします。あなたが共有ホスティングを利用してPHPの設定変更が許可されている場合、.htaccessファイルに次の行を含んでください:
 php_flag register_globals off';
 $string['magicquotesgpc'] = 'あなたは危険なPHP設定「magic_quotes_gpc」をonにしています。Maharaはこの問題の対処を試みますが設定変更を強くお勧めします。あなたが共有ホスティングを利用してPHPの設定変更が許可されている場合、.htaccessファイルに次の行を含んでください:
@@ -65,17 +65,17 @@ $string['artefacttypemismatch'] = 'アーティファクトタイプが一致し
 $string['classmissing'] = 'クラス %s (タイプ %s - プラグイン %s) がありません。';
 $string['artefacttypeclassmissing'] = 'すべてのアーティファクトタイプにはクラスを実装する必要があります。%s がありません。';
 $string['artefactpluginmethodmissing'] = 'アーティファクトプラグイン %s で必要な %s が実装されていません。';
-$string['blocktypelibmissing'] = 'ブロック %s (アーティファクトプラグイン %s ) のlib.phpがありません。';
+$string['blocktypelibmissing'] = 'セクション %s (アーティファクトプラグイン %s ) のlib.phpがありません。';
 $string['unabletosetmultipleblogs'] = '「 %s 」のページ「 %s 」のコピーによる複数日誌の有効化に失敗しました。これは<a href="%s">アカウント</a>ページで手動で設定できます。';
 $string['pleaseloginforjournals'] = 'あなたの日誌および記事すべてを閲覧するにはログアウトした後に再度ログインする必要があります。';
-$string['blocktypemissingconfigform'] = 'ブロックタイプ %s にinstance_config_formを実装する必要があります。';
+$string['blocktypemissingconfigform'] = 'セクションタイプ %s にinstance_config_formを実装する必要があります。';
 $string['versionphpmissing1'] = 'プラグイン %s %s のversion.phpがありません。あなたがプラグイン %s をインストールする予定ではない場合、%s のフォルダを削除してください。';
 $string['blocktypeprovidedbyartefactnotinstallable'] = 'これはアーティファクトプラグイン %s の一部としてインストールされます。';
 $string['blockconfigdatacalledfromset'] = 'configデータを直接設定しないでください。代わりにPluginBlocktype::instance_config_saveを使用してください。';
 $string['invaliddirection'] = '無効な移動先: %s';
 $string['onlyoneprofileviewallowed'] = 'あなたは1つのプロファイルページのみ許可されています。';
-$string['cannotputblocktypeintoview'] = 'このページには %s ブロックタイプを追加できません。';
-$string['onlyoneblocktypeperview'] = 'ページに2つ以上の「 %s 」ブロックタイプは追加できません。';
+$string['cannotputblocktypeintoview'] = 'このページには %s セクションタイプを追加できません。';
+$string['onlyoneblocktypeperview'] = 'ページに2つ以上の「 %s 」セクションタイプは追加できません。';
 $string['errorat'] = '&nbsp;-&nbsp;';
 $string['unrecoverableerror'] = '回復不能なエラーが発生しました。恐らく、あなたはシステムバグに遭遇したと思われます。';
 $string['unrecoverableerrortitle'] = '%s - サイト利用不可';
@@ -111,7 +111,7 @@ $string['artefactsnotfound'] = '次のIDのアーティファクトは見つか�
 $string['artefactnotinview'] = 'アーティファクト %s はページ %s にありません。';
 $string['artefactonlyviewableinview'] = 'このタイプのアーティファクトはページ内でのみ閲覧できます。';
 $string['notartefactowner'] = 'あなたはこのアーティファクトを所有していません。';
-$string['blockinstancenotfound'] = 'ID %s のブロックインスタンスは見つかりませんでした。';
+$string['blockinstancenotfound'] = 'ID %s のセクションインスタンスは見つかりませんでした。';
 $string['interactioninstancenotfound'] = 'ID %s の活動インスタンスは見つかりませんでした。';
 $string['invalidviewaction'] = '無効なページコントロール操作: %s';
 $string['invaliduser'] = '無効なアカウントが選択されました。';

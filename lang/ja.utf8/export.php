@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-10-16 04:39:22 UTC
+ * @updated    2026-11-29 22:51:53 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -22,7 +22,7 @@ $string['exportarchivedescriptionpdf'] = 'あなたはエクスポート時に�
 $string['exportarchivedescriptionpdfbrowser'] = 'ブラウザで表示する: ZIPを解凍してHTMLフォルダ内のindex.htmlを開きます。';
 $string['exportarchivedescriptionpdfpdf'] = 'PDFを表示する: PDFフォルダ内のファイルを開きます。';
 $string['exportarchivedescriptionpdfimport'] = '別のMaharaサイトにインポートする: ZIPファイル全体をアップロードします (Leap2A.xmlのみではありません)。';
-$string['clicktopreview'] = 'クリックしてプレビューする';
+$string['clicktopreview'] = '選択してプレビューする';
 $string['collectionstoexport'] = 'エクスポートするコレクション';
 $string['creatingzipfile'] = 'ZIPファイル作成中';
 $string['Done'] = '完了';
