@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-08-21 07:44:03 UTC
+ * @updated    2026-11-29 22:51:51 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -17,7 +17,7 @@ $string['allmydata'] = '私のデータすべて';
 $string['chooseanexportformat'] = 'エクスポートフォーマットを選択する';
 $string['exportarchivedescription2'] = 'あなたがエクスポートしたコンテンツがHTMLおよびLeap2Aフォーマットの両方で含まれたZIPファイルが届きます。index.htmlを開いてブラウザであなたのポートフォリオを表示するか、Leap2Aファイルを別のMaharaサイトまたはLeap2Aをサポートするポートフォリオプラットフォームにインポートしてください。';
 $string['exportarchivedescriptionpdf'] = 'あなたはエクスポート時に選択したコンテンツを含むHTML、Leap2AおよびPDFのZIPアーカイブを受け取ります。あなたのポートフォリオをブラウザでindex.htmlファイル経由で閲覧するか、エクスポートされたPDFファイルを閲覧するか、Leap2Aフォーマットをサポートする別のポートフォリオプラットフォームにコンテンツをインポートできます。';
-$string['clicktopreview'] = 'クリックしてプレビューする';
+$string['clicktopreview'] = '選択してプレビューする';
 $string['collectionstoexport'] = 'エクスポートするコレクション';
 $string['creatingzipfile'] = 'ZIPファイル作成中';
 $string['Done'] = '完了';

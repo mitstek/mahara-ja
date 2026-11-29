@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-11-09 02:09:05 UTC
+ * @updated    2026-11-29 23:10:09 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -72,7 +72,7 @@ $string['status'] = 'ステータス';
 $string['toggletoolbars'] = 'ツールバーを切り替えてボタンのフルリストを表示/非表示する';
 $string['defaulthint'] = '検索語を入力する';
 $string['imagexofy'] = 'イメージ {x} / {y}';
-$string['clickformore'] = '(詳細情報を表示するには「Enter」を押してください)';
+$string['clickformore'] = '(選択して詳細情報を表示する)';
 $string['goto'] = '「 %s 」に移動する';
 $string['gotomore'] = '続きを読む ...';
 $string['on'] = 'On';

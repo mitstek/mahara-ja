@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-11-28 15:52:34 UTC
+ * @updated    2026-11-29 22:37:15 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -213,7 +213,7 @@ $string['cleanurlsdescription'] = '<p>あなたのサイトのプロファイル
 <li>https://mahara.example.com/user/bob/bobs-portfolio-page</li>
 </ul>
 
-あなたのサーバ管理者はこのオプションを有効にする前に受信リクエストのURLを書き換えれるようウェブサーバを設定する必要があります。</p>
+<p>あなたのサーバ管理者はこのオプションを有効にする前に受信リクエストのURLを書き換えれるようウェブサーバを設定する必要があります。</p>
 <p>この作業のインストラクションに関してMahara wikiの<a href="https://git.mahara.org/catalyst/mahara/-/wikis/System-administration/Configuring-clean-URLs">「クリーンURL設定 (英語)」</a>をご覧ください。</p>';
 $string['cleanurlsdisabled'] = 'クリーンURLは無効にされています。';
 $string['cleanurlsettings'] = 'クリーンURL設定';
@@ -832,19 +832,12 @@ $string['uploadgroupcsverroropenrequest'] = '%s 行目: オープンメンバシ
 $string['uploadgroupcsverrorviewnotifyrequest'] = '%s 行目: viewnotifyの値は %s-%s の間の数字にしてください。';
 $string['uploadgroupcsverrordoesnotallowgroupcategory1'] = '%s 行目: このサイトではグループカテゴリを許可していません。あなたがグループカテゴリを使用したい場合、サイト管理者は「管理エリア → グループ → グループカテゴリ」で有効にできます。';
 $string['uploadgroupcsverrorcategorydoesnotexist'] = '%s 行目: カテゴリ「 %s 」が存在しません。';
-$string['uploadgroupcsvpagedescription3'] = '<p>このページを使用して<acronym title="Comma Separated Values">CSV</acronym>ファイルで新しいグループをアップロードできます。</p>
-
-<p>あなたのCSVファイルの先頭行にはデータのフォーマットを記述してください。必須フィールドは以下のとおりです:</p>
-
-<pre>shortname,displayname,roles</pre
-
-<p>それぞれの「shortname」の長さは半角2-255文字にしてください。「shortname」には半角英数字小文字、「.」、「-」および「_」を使用できます。</p>
-
-<p>「roles」フィールドには以下の設定値を使用できます: %s</p>
-
+$string['uploadgroupcsvpagedescription3'] = '<p>CSVファイルから新しいグループをアップロードしてください。</p>
+<p>最初の行にはデータフォーマットを指定する必要があります。必須フィールドは以下のとおりです:</p> <pre>shortname,displayname,roles</pre>
+<p>それぞれの「shortname」は2～255文字、小文字、数字、「.」、「-」または「_」のみを含める必要があります。</p>
+<p>「roles」フィールドには次のいずれかを入力できます:%s</p>
 %s
-
-<p>必要に応じてあなたのCSVファイルには他のフィールドを使用できます。フィールドの完全なリストは以下のとおりです:</p>
+ <p>利用可能なフィールドの完全なリストは以下のとおりです。</p>
 
 %s';
 $string['uploadgroupcsveditrolesdescription'] = '<p>editrolesフィールドには次のいずれかを使用できます: %s</p>
@@ -1322,9 +1315,7 @@ $string['pendingregistration'] = '登録保留';
 $string['pendingregistrations'] = '登録保留';
 $string['pendingaccountregistrations'] = 'アカウント登録保留';
 $string['pendingregistrations_help'] = '<h1>インスティテューション登録保留</h2><p>選択したインスティテューションで自己登録が有効にされている場合、保留中の登録が表示されます。</p><p>あなたがリクエストを承認した場合、その人はアカウントを有効にするための手順が記載されたメールを受け取ります。アクティベーションリンクをクリックした時点でメンバとして追加されます。リンクは24時間後に期限切れとなります。その後も参加を希望する場合、再度登録する必要があります。</p><p>あなたがリクエストを却下した場合、その人に自動的にメールで通知されます。</p>';
-$string['pendingregistrationspagedescription2'] = '<p>このページではあなたのインスティテューションで自己登録およびメンバシップをリクエストした人を閲覧できます。あなたは登録リクエストを承認または拒否できます。<p>
-<p>登録を承認した場合、人にはアカウントの有効化に関して詳細なインストラクションを記載した通知が送信されます。人が有効化リンクをクリックした場合、インスティテューションのメンバとして追加されます。有効化リンクは24時間で有効期限切れとなり人の詳細は削除されます。まだ登録したい場合、同じ手続きを再度開始する必要があります。</p>
-<p>登録を拒否した場合、人に自動的に通知されます。</p>';
+$string['pendingregistrationspagedescription2'] = 'あなたのインスティテューションの自己登録リクエストを確認および承認または却下してください。';
 $string['pendingregistrationdesc'] = 'あなたのインスティテューションへの自己登録した人のメンバシップを承認または拒否します。';
 $string['pendingdeletiondesc'] = '自分のアカウントを削除したい人の削除を承認または拒否します。';
 $string['pendingusercompletion1'] = '承認が送信されました。人の登録処理の完了を待っています。';

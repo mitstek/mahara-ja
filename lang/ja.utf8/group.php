@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-10-07 06:42:05 UTC
+ * @updated    2026-11-29 22:59:04 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -105,7 +105,7 @@ $string['Created'] = '作成';
 $string['editable'] = '編集可能';
 $string['editability'] = '編集可能';
 $string['windowstart'] = '開始日時';
-$string['windowdatedescriptionadmin'] = 'あなたがグループを一括登録する場合のみ必要に応じてこの日付を設定してください。処理終了後、忘れずにこのフィールドをクリアしてください。';
+$string['windowdatedescriptionadmin'] = 'あなたがグループを一括登録する場合のみこの日付を設定してください。処理終了後、クリアしてください。';
 $string['windowend'] = '終了日時';
 $string['editwindowbetween'] = '%s - %s';
 $string['editwindowfrom'] = '%s から';
@@ -128,8 +128,8 @@ $string['allcategories'] = 'すべてのカテゴリ';
 $string['groupoptionsset'] = 'グループオプションが更新されました。';
 $string['nocategoryselected'] = 'カテゴリ未選択';
 $string['notcategorised'] = 'カテゴリ分けなし';
-$string['hasrequestedmembership'] = 'がこのグループのメンバシップをリクエストしました。';
-$string['hasbeeninvitedtojoin'] = 'がこのグループへの参加を招待されました。';
+$string['hasrequestedmembership'] = 'このグループのメンバシップをリクエストしました。';
+$string['hasbeeninvitedtojoin'] = 'このグループへの参加を招待されました。';
 $string['groupinvitesfrom'] = '参加の招待:';
 $string['requestedmembershipin'] = 'リクエストされたメンバシップ:';
 $string['viewnotify'] = '共有ページ通知';
@@ -281,7 +281,7 @@ $string['addmembers'] = 'メンバを追加する';
 $string['invitationssent'] = '%d 件の招待が送信されました。';
 $string['newmembersadded'] = '%d 名の新しいメンバが追加されました。';
 $string['potentialmembers'] = '潜在的なメンバ';
-$string['sendinvitations'] = '招待を送信する';
+$string['sendinvitations'] = 'メンバーシップ招待を送信する';
 $string['invitemembers'] = 'メンバを招待する';
 $string['userstobeadded'] = '追加される人';
 $string['userstobeinvited'] = '招待される人';
@@ -349,7 +349,7 @@ $string['pending'] = '保留中';
 $string['pendingsince'] = '%s より保留中';
 $string['requestedsince'] = '%s よりリクエスト中';
 $string['requested_on'] = 'リクエスト日時: %s';
-$string['trysearchingforfriends'] = 'あなたのネットワークを広げるため%s新しいフレンドの検索%sをお試しください。';
+$string['trysearchingforfriends'] = '%s人を検索して%sフレンドとして追加してください。';
 $string['nobodyawaitsfriendapproval'] = 'あなたのフレンドになるため承認を待っている人はいません。';
 $string['sendfriendrequest'] = 'フレンドリクエストを送信する';
 $string['sendfriendrequestto'] = '%s にフレンドリクエストを送信する';
