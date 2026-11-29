@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-11-11 01:47:20 UTC
+ * @updated    2026-11-28 15:52:39 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -187,7 +187,7 @@ $string['pluginadmindescription'] = 'プラグインをインストールおよ�
 $string['missingplugindisabled1'] = 'インストール済みプラグイン「 %s 」が見つからなかったため、無効にされました。';
 $string['installedpluginsmissing'] = '次のプラグインがインストールされていますが、見つかりませんでした。';
 $string['ensurepluginsexist'] = 'あなたのすべてインストール済みプラグインが %s 配下で利用可能およびウェブサーバから読み込めることを確認してください。';
-$string['plugintypedescription_blocktype'] = 'ページに配置するプレースホルダブロック内で表示されるブロックの表示順を変更するには個別のブロックを移動してください。数字は特定のブロックタイプがサイトですでに何回使用されているか示します。';
+$string['plugintypedescription_blocktype'] = '「プレースホルダ」セクションをページに追加する際のセクションタイプを表示する順序を決定します。';
 $string['htmlfilters'] = 'HTMLフィルタ';
 $string['htmlfiltersdescription1'] = 'HTML Purifierのフィルタをインストールします。';
 $string['newfiltersdescription1'] = '新しいHTMLフィルタをインストールするにはファイルをフォルダ %s に展開して「インストール」ボタンを選択してください。';
@@ -227,7 +227,7 @@ $string['cleanurlsdescriptionshort'] = '人間が解読可能なURLを使用す�
 $string['embeddedurlstitle1'] = '埋め込みURL';
 $string['embeddedurls_help'] = '<h1>埋め込みURL</h1>
 <p>あなたのサイトURLを変更した場合、テキストセクション、日誌エントリ、インストラクション、フォーラム投稿および同様のコンテンツに埋め込まれたイメージおよびリンクが破損してしまいます。</p><p>古いURLを指定して更新が必要かどうか指定してください。</p>';
-$string['embeddedurlsdescription1'] = '<p>あなたのサイトのURLを変更した場合、ページインストラクション、テキストブロックおよびフォーラム等のテキスト内にあるサイトコンテンツへの既存のリンクは間違った場所を指定することになります。</p><p>潜在的に古いURLが検出された場合、あなたはここで古いURLのドメインを指定および更新して修正できます。</p>';
+$string['embeddedurlsdescription1'] = 'あなたのサイトのURLを変更した場合、テキスト内のリンクを更新する必要があるかどうか確認してください。';
 $string['nopotentialembeddedurls1'] = '<p>潜在的な古いURLは検出されませんでした。</p>';
 $string['potentialembeddedurls1'] = '<p>古いURLが検出されました。</p>';
 $string['oldurl'] = '古いサイトURL';
@@ -238,7 +238,7 @@ $string['domigrateurls'] = 'URLを更新する';
 $string['migrateurlsdescription'] = '「 %s 」で始まる埋め込みURLすべてを「 %s 」で始まるよう変更します。';
 $string['migrateurlsconfirm1'] = 'URLの更新を承認する';
 $string['migratedbasicurls'] = '%s コンテンツURLを更新しました。';
-$string['migratedblockurls'] = '%s ブロックコンテンツURLを更新しました。';
+$string['migratedblockurls'] = '%s セクションコンテンツURLを更新しました。';
 $string['section_view_instructions'] = 'ページインストラクション';
 $string['section_view_description'] = 'ページ説明';
 $string['section_group'] = 'グループ説明';
@@ -636,7 +636,7 @@ $string['confirmdeletemenuitem'] = '本当にこのアイテムを削除して�
 $string['deletingmenuitem'] = 'アイテムの削除中';
 $string['deletefailed'] = 'アイテムの削除に失敗しました。';
 $string['deletefailedonlyadmin'] = 'あなたはこのアカウントを削除できません。これは唯一のシステム管理者アカウントです。';
-$string['externallink'] = '外部リンク';
+$string['externallink'] = 'リンク';
 $string['adminexternallink_help'] = '<h1>リンク</h1><p>あなたがリンクしたい単語を「名称」フィールドに入力してください。そしてURLを「リンク先」フィールドに入力してください。</p>';
 $string['editlinksandresources'] = '「リンクおよびリソース」を編集する';
 $string['linkedto'] = 'リンク先';
@@ -923,8 +923,8 @@ $string['unzipfailed'] = 'Leap2Aファイル %s の展開に失敗しました�
 $string['importfailedfornusers'] = '%d / %d のアカウントのインポートに失敗しました。';
 $string['invalidlistingfile'] = '無効なユーザ名リストです。あなたはこれらのアカウントのエクスポートにMaharaバルクエクスポータを使用しましたか?';
 $string['importing'] = 'インポート中';
-$string['adminuserspagedescription1'] = '<p>ここであなたはどの人をサイトの管理者にするか選択できます。現在の管理者は「現在の管理者」フィールドに潜在的な管理者は「潜在的な管理者」フィールドに一覧表示されます。</p><p>システムには少なくとも1名のサイト管理者を設定する必要があります。</p>';
-$string['institutionadminuserspagedescription1'] = 'ここであなたはどのインスティテューションメンバをインスティテューション管理者にするか選択できます。現在の管理者は「現在の管理者」フィールドに潜在的な管理者は「インスティテューションメンバ」フィールドに一覧表示されます。';
+$string['adminuserspagedescription1'] = '<p>サイト管理者を選択してください。あなたが信頼できる人物であることを確認してください。</p>';
+$string['institutionadminuserspagedescription1'] = 'インスティテューション管理者権限を与えるインスティテューションメンバを選択してください。';
 $string['potentialadmins'] = '潜在的な管理者';
 $string['currentadmins'] = '現在の管理者';
 $string['adminusersupdated'] = '管理者が更新されました。';
@@ -1013,7 +1013,7 @@ $string['probationreportcolumn'] = '保護観察';
 $string['addusertoinstitution1'] = 'インスティテューションに追加する';
 $string['removeuserfrominstitution1'] = 'このインスティテューションから削除する';
 $string['confirmremoveuserfrominstitution'] = '本当にこの人をこのインスティテューションから削除してもよろしいですか?';
-$string['usereditdescription1'] = 'あなたはここでこのアカウントを管理できます。アカウント管理には詳細変更、利用停止、削除およびインスティテューションのメンバシップ変更を含みます。';
+$string['usereditdescription1'] = '詳細変更、一時停止または削除、インスティテューションメンバシップの変更等、このアカウントを管理します。';
 $string['usereditwarning2'] = 'このアカウントの設定を変更した場合、アカウント保持者が現在ログインしている場合はログアウトされます。';
 $string['suspenduserdescription'] = 'アカウントの利用停止が解除されるまで利用停止された人はログインできません。';
 $string['deleteusernote'] = 'この処理は<strong>元に戻せません</strong>ので注意してください。';
@@ -1056,7 +1056,6 @@ $string['newusercreated'] = '新しいアカウントが正常に作成されま
 $string['noleap2axmlfiledetected'] = 'leap2a.xmlファイルが検出されませんでした - 再度あなたのエクスポートファイルを確認してください。';
 $string['Or'] = 'または';
 $string['userwillreceiveemailandhastochangepassword'] = '新しいアカウント詳細を記載したメールが送信されます。初回ログイン時、パスワードの変更を求められます。';
-$string['uploadzipfile'] = 'エクスポート済みZIPファイルをアップロードする';
 $string['importaccount'] = 'アカウントをインポートする';
 $string['adduser.leap2afile_help'] = '<h1>アカウントをインポートするt</h1><p>このオプションを使用した場合、あなたは以前にエクスポートしたファイルを別のMaharaサイトからインポートできます。デフォルトではZIPファイルにはコンテンツに関する構造情報を含む「Leap2A」ファイルが含まれています。これにより別のサイトからあなたのサイトにポートフォリオコンテンツをインポートできるようになります。</p><p>ファイルを含むすべてのコンテンツがアップロードされるようにLeap2Aファイルだけでなく、ZIPファイル全体をアップロードしてください。</p>';
 $string['usercreationmethod'] = '1 - 作成方法';
