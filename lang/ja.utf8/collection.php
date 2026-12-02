@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-11-29 21:20:53 UTC
+ * @updated    2026-12-02 01:59:22 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -36,7 +36,7 @@ $string['canteditcollection'] = 'あなたはこのコレクションの編集�
 $string['cantcreatecollection'] = 'あなたはこのコレクションの作成を許可されていません。';
 $string['cantdeletecollection'] = 'あなたはこのコレクションを削除できません。';
 $string['cantdeletecollectionsubmission'] = 'このコレクションは提出状態であるため、あなたは削除できません。';
-$string['canteditdontown'] = 'あなたの所有ではないためこのコレクションを編集できません。';
+$string['canteditdontown'] = 'あなたの所有ではないため、このコレクションは編集できません。';
 $string['canteditsubmitted1'] = '評価のために「%s 」提出されているため、あなたはこのコレクションを編集できません。あなたはリリースされるまで待つ必要があります。';
 $string['collection'] = 'コレクション';
 $string['Collection'] = 'コレクション';
