@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-11-29 23:10:09 UTC
+ * @updated    2026-12-02 02:29:55 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -184,7 +184,7 @@ $string['pluginenabled'] = 'プラグインが表示にされました。';
 $string['plugindisabled'] = 'プラグインが秘匿されました。';
 $string['plugindisableduser'] = '%s プラグインは無効にされています。この機能を有効にするにはあなたの管理者にご相談ください。';
 $string['pluginnotenabled'] = 'プラグインは秘匿されています。あなたはまず %s プラグインを表示にする必要があります。';
-$string['pluginexplainaddremove'] = 'Maharaプラグインは常にインストールされているため、URLを知っている人であればアクセスできます。機能を有効または無効にする代わりに以下のプラグインの横にある「表示」または「秘匿」リンクをクリックしてプラグインを表示または秘匿できます。';
+$string['pluginexplainaddremove'] = 'インストールされているすべてのプラグインを表示した後、可能な場合は設定を変更してください。';
 $string['pluginbrokenanddisabledtitle1'] = '不完全なプラグイン「 %s 」が無効にされました。';
 $string['pluginbrokenanddisabled'] = '誰かが %s プラグインのロードを試みましたがロードできませんでした。
 さらなるエラーを避けるためこのプラグインは無効にされました。
@@ -239,7 +239,7 @@ $string['alltags'] = 'すべてのタグ';
 $string['sortalpha'] = 'タグをアルファベット順に並べ替える';
 $string['sortfreq'] = 'タグを使用頻度順に並べ替える';
 $string['sortresultsby'] = '並べ替え:';
-$string['sortedby'] = '並べ替え';
+$string['sortedby'] = '並べ替え:';
 $string['sortby'] = '並べ替え:';
 $string['tagsort_all'] = 'すべてのタグ';
 $string['tagsort_name'] = 'タグ名';
@@ -1311,7 +1311,7 @@ $string['historical'] = '長期時系列データ';
 $string['institutions'] = 'インスティテューション';
 $string['logins'] = 'ログイン';
 $string['members'] = 'メンバ';
-$string['blocks'] = 'ブロック';
+$string['blocks'] = 'セクション';
 $string['artefacts'] = 'アーティファクト';
 $string['posts'] = '投稿';
 $string['facebookdescription'] = 'Maharaはeポートフォリオおよびソーシャルネットワーキングを構築するためのオープンソースウェブアプリケーションです。
@@ -1337,7 +1337,7 @@ $string['maximumSelected'] = '最大アイテム数が選択されました。';
 $string['noResults'] = '結果は見つかりませんでした。';
 $string['searching'] = '検索中 ...';
 $string['styleguide_title'] = 'スタイルガイド';
-$string['styleguide_description'] = 'このスタイルガイドではMaharaで使用される異なるタイプのコンポーネントすべてに関して説明します。これらは1箇所に入れられるためあなたの新しいテーマまたはプラグインの開発時にスタイリングされているかどうか簡単に確認できます。個々のコンポーネントがどのように表示されるか確認したい場合、あなたのサイトに異なるテーマを適用してください。';
+$string['styleguide_description'] = 'Maharaで使用されているビジュアルコンポーネントを1箇所で表示します。あなたのサイトに別のテーマを適用後、それぞれのコンポーネントがどのように表示されるか確認してください。';
 $string['cli_incorrect_value'] = '値が正しくありません。再度お試しください。';
 $string['progresspagedescription'] = 'コレクションのポートフォリオ完了ページです。';
 $string['activitypagedescription'] = 'グループ内アウトカムコレクションの活動ページです。';
