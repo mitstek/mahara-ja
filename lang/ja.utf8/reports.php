@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-12-04 12:05:17 UTC
+ * @updated    2026-12-08 22:21:57 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -130,7 +130,67 @@ $string['collaboration.friends_help'] = '<h1>フレンド</h1>
 <p>選択した期間中にフレンドと共有されたポートフォリオの合計数です。</p>';
 $string['completionverification.portfoliotitle_help'] = '<h1>ポートフォリオ</h1>
 <p>ポートフォリオのタイトルです。</p>';
+$string['completionverification.portfoliocreationdate_help'] = '<h1>ポートフォリオ作成</h1> <p>これはポートフォリオが作成された日付です。</p>';
+$string['completionverification.templatetitle_help'] = '<h1>テンプレートタイトル</h1>
+<p>これはポートフォリオコピー元のテンプレートのタイトルです。</p>';
+$string['completionverification.accessgranteddate_help'] = '<h1>アクセス権付与</h1>
+<p>これはポートフォリオが共有された日付です。</p>';
+$string['completionverification.revokedbyauthor_help'] = '<h1>作成者によるアクセス権取り消し</h1>
+<p>これはポートフォリオ作成者がレビュー担当者に対するポートフォリオへのアクセスを取り消した日付です。</p>';
+$string['completionverification.revokedbyverifier_help'] = '<h1>レビュー担当者によるアクセス権取り消し</h1>
+<p>これはレビュー担当者がポートフォリオへのアクセス権を取り消した日付です。</p>';
+$string['completionverification.dateverified_help'] = '<h1>レビュー担当者の主ステートメント確認</h1>
+<p>これはレビュー担当者がポートフォリオの主ステートメントを確認した日付です。</p>';
 $string['completionverification.completionpercentage_help'] = '<h1>完了パーセンテージ</h1>
 <p>これはポートフォリオ内で「承認済み」(および必要に応じて検証済み) とマークされたページの割合です。</p>';
+$string['users.loggedin_help'] = '<h1>ログイン済み</h1>
+<p>選択した期間中にサイトにログインした人の数です。</p>';
+$string['users.created_help'] = '<h1>作成済み</h1>
+<p>選択した期間中に作成されたアカウント数です。</p>';
+$string['users.total_help'] = '<h1>合計</h1>
+<p>選択した期間に存在するアカウントの総数です。</p>';
+$string['groups.group_help'] = '<h1>グループ</h1>
+<p>選択した期間に作成されたグループが一覧表示されます。</p>';
+$string['groups.members_help'] = '<h1>メンバ</h1>
+<p>選択した期間中に作成されたグループに属するすべてのメンバの総数です。</p>';
+$string['groups.views_help'] = '<h1>ページ</h1>
+<p>選択した期間に作成されたグループ内のすべてのページの合計です。</p>';
+$string['groups.groupcomments_help'] = '<h1>グループページコメント</h1>
+<p>選択した期間中に作成されたグループのグループページおよびアーティファクトに追加されたすべてのコメントの合計です。</p>';
+$string['groups.sharedviews_help'] = '<h1>共有ページ</h1>
+<p>選択した期間中に作成されたグループと共有されたすべてのページ (コレクション内のすべてのページを含む) 合計です。</p>';
+$string['groups.sharedcomments_help'] = '<h1>共有ページコメント</h1>
+<p>選択した期間中に作成されたグループと共有された後にページおよびページアーティファクトに追加されたすべてのコメントの合計です。</p>
+<p>ページが共有される前に追加されたコメントはカウントされません。</p>';
+$string['groups.forums_help'] = '<h1>フォーラム</h1>
+<p>選択した期間に作成されたグループ内で利用可能なすべてのフォーラムの合計です。</p>';
+$string['groups.posts_help'] = '<h1>フォーラム投稿</h1>
+<p>選択した期間中に作成されたグループ内のすべてのフォーラム投稿の合計です。</p>';
+$string['pageactivity.view_help'] = '<h1>ページ</h1>
+<p>レポート期間中に変更されたページのタイトルです。</p>';
+$string['pageactivity.collection_help'] = '<h1>コレクション</h1>
+<p>レポート期間中に変更されたページがコレクションの一部である場合のコレクションのタイトルです。</p>';
+$string['pageactivity.owner_help'] = '<h1>オーナ</h1>
+<p>レポート期間中に変更されたページのオーナである個人、グループまたはインスティテューションです。</p>';
+$string['pageactivity.created_help'] = '<h1>作成日</h1>
+<p>ページが作成された日付です。レポート期間中に変更されたページのみ表示されます。</p>';
+$string['pageactivity.modified_help'] = '<h1>最終修正日</h1>
+<p>レポート期間中にページが最後に修正された日付です。</p>';
+$string['pageactivity.visited_help'] = '<h1>最終訪問日</h1>
+<p>レポート期間中にページが変更された場合、人が最後にページを訪問した日付です。</p>';
+$string['pageactivity.blocks_help'] = '<h1>ブロック</h1>
+<p>レポート期間中にページが変更された場合のページ上すべてのブロックの合計です。</p>';
+$string['pageactivity.visits_help'] = '<h1>訪問数</h1>
+<p>レポート期間中にページが変更された場合のページすべての訪問数の合計です。</p>';
+$string['pageactivity.comments_help'] = '<h1>コメント</h1>
+<p>レポート期間中にページが変更された場合のページすべてのページコメントおよびアーティファクトコメントの合計です。</p>';
+$string['ANY.submittedstatus_help'] = '<h1>提出ステータス</h1>
+<p>ポートフォリオの提出ステータスは以下のいずれかとなります:</p>
+<ul>
+<li><strong>未提出:</strong> ポートフォリオが提出されていないか、リリース後に通常のポートフォリオに変更されています。</li>
+<li><strong>提出済み:</strong> ポートフォリオがグループまたは外部システムに提出されました。</li>
+<li><strong>アーカイブ中:</strong> ポートフォリオは公開されてアーカイブ待ちです。</li>
+<li><strong>リリース済み:</strong> ポートフォリオは提出後にリリースされましたが、まだ通常のポートフォリオに変更されていません。</li>
+</ul>';
 $string['comparisons.views_help'] = '<h1>ページ</h1>
 <p>選択した期間におけるインスティテューション内のページ数です。</p>';
