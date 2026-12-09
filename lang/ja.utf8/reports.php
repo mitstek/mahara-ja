@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-12-08 22:21:55 UTC
+ * @updated    2026-12-09 22:06:44 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -193,5 +193,51 @@ $string['ANY.submittedstatus_help'] = '<h1>提出ステータス</h1>
 <li><strong>アーカイブ中:</strong> ポートフォリオは公開されてアーカイブ待ちです。</li>
 <li><strong>リリース済み:</strong> ポートフォリオは提出後にリリースされましたが、まだ通常のポートフォリオに変更されていません。</li>
 </ul>';
+$string['content.name_help'] = '<h1>名称</h1>
+<p>コンテンツアイテム名です。</p>
+<p>このレポートを「すべてのインスティテューション」に対して表示した場合、サイト全体の設定もいくつか含まれますが、個々のブロックタイプは含まれません。これらは個々のインスティテューションを選択した場合に表示されます。</p>';
+$string['content.modified_help'] = '<h1>修正済み</h1>
+<p>選択した期間中に修正されたすべてのアイテムの合計が表示されます。</p>
+<p>負の数値は追加または編集されたアイテムよりも削除されたアイテムの方が多いことを示します。</p>';
+$string['content.total_help'] = '<h1>合計</h1>
+<p>選択した期間中にインスティテューションまたはサイトにあるすべてのアイテムの合計です。</p>';
+$string['masquerading.user_help'] = '<h1>人</h1>
+<p>選択した期間中に管理者にマスカレードされた人です。</p>';
+$string['masquerading.reason_help'] = '<h1>理由</h1>
+<p>別の人にマスカレーディングする理由です。</p>
+<p>理由が表示されるのは管理者が理由を提示する必要がある場合のみです。</p>';
+$string['masquerading.masquerader_help'] = '<h1>マスカレーディング管理者</h1>
+<p>人のアカウントにログインしたインスティテューションまたはサイト管理者です。</p>';
+$string['masquerading.date_help'] = '<h1>マスカレーディングの開始</h1>
+<p>管理者がマスカレーディングセッションを開始した時刻です。管理者がマスカレーディングを停止した時刻は記録されません。</p>';
+$string['smartevidence.collection_help'] = '<h1>コレクション</h1>
+<p>選択した期間中に作成されたポートフォリオです。これはSmartEvidenceで設定されています。</p>';
+$string['smartevidence.pagecount_help'] = '<h1>ページ</h1>
+<p>選択した期間に作成されたポートフォリオに含まれるページ数です。</p>';
+$string['ANY.accessrules_help'] = '<h1>アクセスリスト</h1>
+<p>選択した期間に作成されたSmartEvidenceを使用してポートフォリオにアクセスできる人、インスティテューションおよびグループが一覧表示されます。</p>
+<p>シークレットURLの数も記載されていますが、プライバシ保護のため、URL自体は表示されません。</p>';
+$string['accesslist.owner_help'] = '<h1>オーナ</h1>
+<p>選択した期間中にポートフォリオを作成した人です。</p>';
+$string['accesslist.views_help'] = '<h1>ポートフォリオ</h1>
+<p>選択した期間中に作成されたポートフォリオです。</p>';
+$string['accesslist.numviews_help'] = '<h1>ページ数</h1>
+<p>ポートフォリオ内のページ数です。</p>';
+$string['comparisons.members_help'] = '<h1>メンバ</h1>
+<p>選択した期間におけるインスティテューションのメンバ数です。</p>';
 $string['comparisons.views_help'] = '<h1>ページ</h1>
 <p>選択した期間におけるインスティテューション内のページ数です。</p>';
+$string['comparisons.blocks_help'] = '<h1>ブロック</h1>
+<p>選択した期間中にインスティテューションメンバが作成したブロック数です。</p>';
+$string['comparisons.artefacts_help'] = '<h1>アーティファクト</h1>
+<p>選択した期間中にインスティテューションメンバが作成したフォーラム投稿の数です。</p>';
+$string['comparisons.posts_help'] = '<h1>フォーラム投稿</h1>
+<p>選択した期間中にインスティテューションメンバが作成したフォーラム投稿の数です。</p>';
+$string['logins.count_logins_help'] = '<h1>ログイン</h1>
+<p>選択した期間におけるインスティテューションメンバのログイン総数です。</p>
+<p>これは人が1日に2回サイトにログインした場合、両方のログインがここでカウントされることを意味します。「アクティブな人」のカウントでは1回のみカウントされます。</p>';
+$string['logins.count_active_help'] = '<h1>アクティブな人</h1>
+<p>選択した期間中にサイトにログインしたインスティテューションメンバーの数です。</p>
+<p>例えば人が1日に2回サイトにログインした場合、「アクティブな人」カウントでは1回しかカウントされませんが、「ログイン」カウントでは2回カウントされます。</p>';
+$string['submissions.submittedto_help'] = '<h1>送信先</h1>
+<p>ポートフォリオが送信されたグループまたはホストです。LTI Advantageモジュールが有効およびホストが登録された外部サイト名である場合、省略名が表示されます。</p>';
