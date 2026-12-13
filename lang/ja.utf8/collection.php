@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-12-08 15:10:36 UTC
+ * @updated    2026-12-13 20:32:52 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -70,12 +70,11 @@ $string['delete_collection_group'] = 'グループコレクションを削除す
 $string['delete_collection'] = 'コレクションを削除する';
 $string['deletespecifiedcollection'] = 'コレクション「 %s 」を削除する';
 $string['deletespecified_group_collection'] = 'グループコレクション「 %s 」を削除する';
-$string['cannotdeletecollectionduetocopies'] = 'このコレクションを削除できません。%s つの自動コピーされたテンプレートコピーに関連付けられています。';
+$string['cannotdeletecollectionduetocopies'] = 'このコレクションを削除できません。自動コピーされた %s 個のテンプレートコピーに関連付けられています。';
 $string['deletingcollection'] = 'コレクションの削除';
 $string['deleteview'] = 'コレクションからページを削除する';
 $string['description'] = 'コレクション説明';
-$string['collectiondragupdate1'] = '「コレクションに登録済みのページ」にページを移動するには「ページをコレクションに追加する」ボックスからページ名をドラッグするか、チェックボックスをチェックして「ページを追加する」ボタンをクリックしてください。<br>
-あなたはページ名をドラッグまたは矢印ボタンを使用することで「コレクションに登録済みのページ」エリアのページを並べ替えることができます。';
+$string['collectiondragupdate1'] = 'このコレクションのページを管理します。<p>「コレクションにページを追加する」ボックスからページをドラッグするか、チェックボックスを選択して「ページを追加する」ボタンを選択してコレクションに追加してください。</p> <p>[コレクションに登録済みのページ]エリアでページをドラッグするか、矢印ボタンを使用して並べ替えてください。';
 $string['viewsincollection'] = 'コレクションに登録済みのページ';
 $string['editcollection'] = 'コレクションを編集する';
 $string['edit_help'] = '<h1>コレクション詳細</h1><p>ここであなたはコレクションにタイトルおよび説明を付けてコレクションの内容を人に伝えれます。</p>';
