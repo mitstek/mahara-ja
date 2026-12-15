@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-05-25 11:19:40 UTC
+ * @updated    2026-12-13 21:07:57 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -15,16 +15,20 @@ defined('INTERNAL') || die();
 
 $string['pluginname'] = 'スキン';
 $string['myskins'] = 'スキン';
+$string['index_help'] = '<h1>スキン</h1><p>あなたはスキンで背景、色、フォント、ボタン等を変更してポートフォリオページの外観をカスタマイズできます。あなたはカスタムCSSを追加することもできます。</p><p>他の人が共有しているスキンがここに表示されるため、あなたはお気に入りに追加できます。</p><p>あなたは他のMaharaサイトからスキンをインポートしたり、他のMaharaサイトにエクスポートできます。</p>';
 $string['siteskinmenu'] = 'スキン';
 $string['header'] = 'ヘッダ';
-$string['blockheading'] = 'ブロックヘッディング';
+$string['blockheading'] = 'セクションヘッディング';
 $string['themedefault'] = 'テーマデフォルト';
-$string['blockheaderfontfamily'] = 'ブロックヘッダフォント';
-$string['blockheaderfontcolor'] = 'ブロックヘッダテキスト色';
+$string['blockheaderfontfamily'] = 'セクションヘッダフォント';
+$string['blockheaderfontcolor'] = 'セクションヘッダテキスト色';
 $string['headerbackgroundcolor'] = 'ヘッダ背景色';
+$string['header_background_color_help'] = '<h1>ヘッダ背景色</h1><p>これはページヘッダの背景色です。あなたがヘッダ背景画像を使用している場合、これは表示されません。</p>';
 $string['headerbackgroundimage'] = 'ヘッダ背景イメージ';
+$string['headerbackgroundimage_desc'] = '最小幅: 1832px、最小高さ: 232px';
 $string['headerbackgroundrepeat'] = 'ヘッダ背景の繰り返し';
-$string['bodybackgroundcolour'] = 'ページ背景色';
+$string['bodybackgroundcolour'] = 'ページボディ背景色';
+$string['bodybackgroundcolor_help'] = '<h1>ページ背景色</h1><p>これはヘッダを除くページの背景色です。ページ背景画像が追加されている場合、これは表示されません。</p>';
 $string['bodybackgroundimage'] = 'ページ背景イメージ';
 $string['deletethisskin'] = 'このスキンを削除する';
 $string['skindeleted'] = 'スキンが削除されました。';
@@ -33,6 +37,8 @@ $string['deletespecifiedskin'] = 'スキン「 %s 」を削除する';
 $string['deleteskinconfirm'] = '本当にこのスキンを削除してもよろしいですか? 元に戻せません。';
 $string['deleteskinusedinpages'] = 'あなたが削除しようとしているスキンは %d ページで使用されています。';
 $string['importskins'] = 'スキンをインポートする';
+$string['import_help'] = '<h1>スキンをインポートする</h1>
+<p>ゼロからスキンを作成するのではなく、他のMaharaサイトからスキンをインポートして出発点とします。</p>';
 $string['importskinsmenu'] = 'インポート';
 $string['importskinsnotice'] = 'インポートするにはスキン定義を含む有効なXMLファイルを選択してください。';
 $string['validxmlfile'] = '有効なXMLファイル';
@@ -43,6 +49,16 @@ $string['exportthisskin'] = 'このスキンをエクスポートする';
 $string['exportspecific'] = '「 %s 」をエクスポートする';
 $string['exportskinsmenu'] = 'エクスポート';
 $string['createskin'] = 'スキンを作成する';
+$string['createskin_help'] = '<h1>スキンを作成する</h1> <p>
+あなたは独自のスキンをデザインして背景を設定したり、テキスト、リンク色およびフォントを選択したり、テーブルまたはボタンの外観を変更できます。
+あなたがCSSに精通している場合、独自のカスタムCSSを追加して、より柔軟に設定もできます。
+</p> <p>
+画面上のさまざまなオプションを確認して変更を加えてください。
+その後、あなたは作成したスキンをページに簡単に適用して確認できます。
+</p> <p>
+あなたがスキンを共有したい場合、「スキンアクセス」で公開を選択してください。
+これにより、他の人もあなたのスキンを自分のページに適用できるようになります。
+</p>';
 $string['editthisskin'] = 'このスキンを編集する';
 $string['editsiteskin?'] = 'これはサイトスキンです。編集してもよろしいですか?';
 $string['editskin'] = 'スキンを編集する';
@@ -146,6 +162,8 @@ $string['normalbuttoncolor'] = '通常ボタン色';
 $string['hoverbuttoncolor'] = 'ハイライトボタン色';
 $string['buttontextcolor'] = 'ボタンテキスト色';
 $string['skincustomcss'] = 'カスタムCSS';
+$string['view_custom_css_help'] = '<h1>カスタムCSS</h1>
+<p>このスキンを使用するページに適用するカスタムCSSルールを追加してください。カスタムCSSはスキンのプレビューイメージには表示されません。一部のCSSはページが表示される前に削除されます。</p><p>カスタムCSSが期待どおりにレンダリングされない場合、あなたのサイト管理者にご連絡ください。</p>';
 $string['chooseviewskin'] = 'ページスキンを選択する';
 $string['chooseskin'] = 'スキンを選択する';
 $string['notsavedyet'] = 'まだ保存されていません。';
@@ -155,30 +173,18 @@ $string['viewskinchanged'] = 'ページスキンが変更されました。';
 $string['manageskins'] = 'スキンを管理する';
 $string['sitefontsmenu'] = 'フォント';
 $string['sitefonts'] = 'フォント';
-$string['sitefontsdescription'] = 'あなたのサイトのスキンで使用するため以下のフォントがインストールされています。';
-$string['installfontinstructions3'] = '<p>
-ウェブページに埋め込めるフォントをCSS @font-faceルールに準拠した形で追加してください。すべての作者/開発者がこれを許可するわけではないことに留意してください。
-</p>
-<p>
-ウェブページへの埋め込みが許可された適切なフリーフォントを探せた場合、あなたは次のフォーマットに変換する必要があります:
-<br>TrueTypeフォント (TTF)、Embedded OpenTypeフォント (EOT)、Web Open Font Formatフォント (WOFF) およびScalable Vector Graphicフォント (SVG)。
-</p>
-<p>
-あなたは変換に<a href="https://www.fontsquirrel.com/tools/webfont-generator/">FontSquirrel Online Generator</a>を利用できます。
-</p>
-<p>
-また、あなたは次の手順でGoogleフォントをインストールできます:
-<p>あなたは以下の手順でGoogleフォントをインストールできます:</p>
+$string['sitefontsdescription'] = '次のフォントをスキンで使用できます。';
+$string['installfontinstructions3'] = '<p>CSSの@font-faceルールを使用してスキンで使用するフォントを追加してください。すべてのフォントの作成者または組織がウェブ埋め込みを許可しているわけではありません。使用前にライセンスを確認してください。フォントはTrueType (TTF) またはWeb Open Font Format 2.0 (WOFF2) フォーマットである必要があります。</p>
+<p>Googleフォントをインストールするには:</p>
 <ol>
-<li><a href="https://gwfh.mranftl.com">Google webfonts helper</a>にアクセスしてください。これをあなたの自己責任で実施してください。このサービスはGoogle Fontsが提供するものではありません。</li>
-<li>あなたが探しているフォントを選択してください。</li>
+<li><a href="https://gwfh.mranftl.com">Google Webfonts Helper</a>にアクセスしてください (自己責任で使用してください。これはGoogleのサービスではありません)。</li>
+<li>フォントを選択してください。</li>
 <li>ステップ1で必要な文字セットを選択してください。</li>
-<li>ステップ2で利用可能にしたいスタイルを選択してください。</li>
-<li>ステップ3で「Historic Support」を選択した後、アップロードが必要なすべてのフォントファイルを取得してください。</li>
-<li>ステップ4で生成されたフォントのZIPファイルをダウンロードしてください。</li>
-<li>そのZIPファイルをこのフォームにアップロードしてください。</li>
-</ol>
-</p>';
+<li>ステップ2で必要なスタイルを選択してください。</li>
+<li>ステップ3で「レガシサポート」を選択してください。</li>
+<li>ステップ4でフォントのZIPファイルをダウンロードしてください。</li>
+<li>このフォームを使用してZIPファイルをアップロードしてください。</li>
+</ol>';
 $string['nofonts'] = 'フォントがありません。';
 $string['font'] = 'フォント';
 $string['fonts'] = 'フォント';
@@ -210,7 +216,7 @@ $string['bolditalic'] = '太字イタリック';
 $string['fonttype'] = 'フォントタイプ';
 $string['headingandtext'] = 'ヘッディングおよびテキスト';
 $string['headingonly'] = 'ヘッディングのみ';
-$string['fontuploadinstructions3'] = '<br>必要なフォントファイルをアップロードする場合、あなたは上の手順で生成されたZIPファイルをアップロードするか、<br>TTF、WOFFおよびライセンスファイルを個別にアップロードできます。';
+$string['fontuploadinstructions3'] = '<br />上の手順に従って生成されたZIPファイルをアップロードするか、TTF、WOFF2およびライセンスファイルを個別にアップロードしてください。';
 $string['fontfiles'] = 'フォントファイル';
 $string['fontfilemissing'] = 'ZIPファイルに「 %s 」フォントファイルが含まれていません。';
 $string['zipfontfiles'] = 'ZIPアーカイブ内のフォントファイル';
