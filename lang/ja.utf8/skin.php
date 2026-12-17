@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-12-13 21:07:57 UTC
+ * @updated    2026-12-17 14:11:42 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -221,12 +221,16 @@ $string['fontfiles'] = 'フォントファイル';
 $string['fontfilemissing'] = 'ZIPファイルに「 %s 」フォントファイルが含まれていません。';
 $string['zipfontfiles'] = 'ZIPアーカイブ内のフォントファイル';
 $string['fontfilezip'] = 'ZIPアーカイブ';
+$string['fontfileZip_help'] = '<h1>ZIPアーカイブ</h1><p>フォントのTTF、WOFF2およびライセンスファイルを含むZIPファイルです。</p>';
 $string['notvalidfontfile'] = 'これは有効な %s フォントファイルではありません。';
 $string['nosuchfont'] = '提供された名称のフォントはありません。';
 $string['fontfilettf'] = 'TTFフォントファイル';
+$string['fontfileTTF_help'] = '<h1>TTFフォントファイル</h1><p>TrueTypeフォント (Firefox 3.5以降、Opera 10以降、Safari 3.1以降、Chrome 4.0.249.4以降用) です。</p>';
 $string['fontfilewoff1'] = 'WOFF2フォントファイル';
+$string['fontfileWOFF2_help'] = '<h1>WOFF2フォントファイル</h1><p>Web Open Font Formatフォント2.0 (Firefox 39以降、Edge 14以降、Chrome 36以降、Safari 12以降、Opera 23以降、iOS 10以降用) です。</p>';
 $string['fontfilelicence'] = 'ライセンスファイル';
 $string['fontnotice'] = 'フォント通知';
+$string['fontnotice_help'] = '<h1>フォント通知</h1><p>CSSファイルに追加されたフォントおよびその作成者を説明する1行です。。</p>';
 $string['filepathnotwritable'] = '「 %s 」にファイルを書き込めません。';
 $string['showfonts'] = '表示';
 $string['fonttypes.all'] = 'すべてのフォント';
