@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-09-20 22:53:57 UTC
+ * @updated    2026-12-17 14:27:33 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -52,11 +52,79 @@ $string['allowcomments'] = 'コメントを許可する';
 $string['ownerformat'] = '氏名表示フォーマット';
 $string['ownerformat_help'] = '<h1>氏名表示フォーマット</h1><p>他の人があなたのポートフォリオ閲覧時に確認できる表示名を選択してください。</p>';
 $string['createtags'] = 'タグから作成する';
+$string['createtags_help'] = '<h1>タグからページを作成する</h1>
+タグを検索または入力してコンテンツを自動的にあなたのページに読み込みます。あなたが複数のタグを入力した場合、これらすべてのタグが付けられたコンテンツのみがページに表示されます。その後、あなたはセクションを並べ替えたり削除できます。<hr>
+<h2>詳細</h2>
+<p>作成されるページにはタグ付けしたコンテンツ (アーティファクトおよびセクション) が含まれます。</p>
+
+<table>
+<tr>
+<th>タイプ</th>
+<th>カウント</th>
+<th>セクション</th>
+</tr>
+<tr>
+<td rowspan="2" valign="top">イメージ</td>
+<td>1</td>
+<td valign="top">イメージ</td>
+</tr>
+<tr>
+<td valign="top">2枚以上</td>
+<td valign="top">イメージギャラリーとしてのイメージ</td>
+</tr>
+<tr>
+<td rowspan="2" valign="top">PDF</td>
+<td valign="top">1</td>
+<td valign="top">PDF</td>
+</tr>
+<tr>
+<td valign="top">2以上</td>
+<td valign="top">ダウンロードするファイル</td>
+</tr>
+<tr>
+<td valign="top">汎用ファイル</td>
+<td valign="top">1以上</td>
+<td>ダウンロードするファイル</td>
+</tr>
+<tr>
+<td rowspan="2" valign="top">音声/ビデオ</td>
+<td valign="top">1</td>
+<td valign="top">内部メディア</td>
+</tr>
+<tr>
+<td valign="top">2以上</td>
+<td valign="top">ダウンロードするファイル</td>
+</tr>
+<tr>
+<td valign="top">フォルダ</td>
+<td valign="top">1以上</td>
+<td valign="top">フォルダー</td>
+</tr>
+<tr>
+<td valign="top">日誌</td>
+<td valign="top">1件以上</td>
+<td valign="top">日誌</td>
+</tr>
+<tr>
+<td valign="top">テキスト</td>
+<td valign="top">1+</td>
+<td valign="top">テキスト</td>
+</tr>
+<tr>
+<td valign="top">プラン／タスク</td>
+<td valign="top">1件以上</td>
+<td valign="top">プラン 例:タグ付けされたタスクを含むプラン全体</td>
+</tr>
+</table>
+<p><strong>注記</strong>: 選択したタグは最初のセクションをページに追加するためにのみ使用されます。その後で他のコンテンツにタグを付ける場合、あなたがページに追加する必要があります。また、あなたがセクションを削除した場合、自動的に再度追加されることはありません。</p>
+<p>あなたが次回に別のタグ (または同じタグを再度) 選択した場合、新しいコンテンツがページに追加されます。</p>';
 $string['anonymise'] = '匿名化する';
+$string['anonymise_help'] = '<h1>匿名化</h1><p>ページの作成者としてのあなたの氏名を他の人から秘匿します。希望すれば管理者およびスタッフは引き続きあなたの氏名を確認できます。</p>';
 $string['Lock'] = 'ロック';
 $string['Unlock'] = 'ロック解除';
 $string['Locked'] = 'ロック';
 $string['Unlocked'] = 'ロック解除';
+$string['settings.locked_help'] = '<h1>ロック</h1><p>あなたがこのページをロックした場合、グループ管理者のみ編集できます。</p>';
 $string['profileviewtitle'] = 'プロファイルページ';
 $string['dashboardviewtitle'] = 'ダッシュボードページ';
 $string['viewname'] = 'ページ名';
