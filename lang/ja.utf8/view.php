@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-12-17 14:27:33 UTC
+ * @updated    2026-12-22 10:46:40 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -143,6 +143,7 @@ $string['institutionviewscollections2'] = 'インスティテューションポ�
 $string['viewdeleted'] = 'ページが削除されました。';
 $string['deletethisview'] = 'このページを削除する';
 $string['submitthisviewto1'] = 'このページを評価のために送信する ->';
+$string['submitthiscollectionto2'] = 'このコレクションを評価のためにグループに送信する';
 $string['forassessment1'] = '評価のために送信する';
 $string['accessfromdate3'] = '%s 以前、誰もこのページを閲覧できません。';
 $string['accessuntildate3'] = '%s 以降、誰もこのページを閲覧できません。';
@@ -163,6 +164,7 @@ $string['Viewscollections1'] = 'ポートフォリオ';
 $string['Viewscollections2'] = 'ポートフォリオ';
 $string['viewsubmittedtogroup1'] = 'このポートフォリオは<a href="%s">%s</a>に送信されました。';
 $string['viewsubmittedtogroupon1'] = 'このポートフォリオは<a href="%s">%s</a>に対して %s に送信されました。';
+$string['viewsubmittedtogroupon1_no_link'] = 'このポートフォリオは %s に対して %s に送信されました。';
 $string['viewsubmittedtogroupgrade'] = 'このポートフォリオは課題「 <a href="%s">%s</a> 」 (%s) に対して %s に送信されました。';
 $string['viewsubmittedtohoston'] = 'このポートフォリオは %s に送信されました。';
 $string['viewsubmittedtohost'] = 'このポートフォリオは評価のために送信されました。';
@@ -192,6 +194,8 @@ $string['nosharedviewsyet'] = 'このグループで共有されているペー�
 $string['viewssharedtogroupbyothers'] = '他の人がこのグループと共有しているページ';
 $string['sharedviews'] = '共有ページ';
 $string['submissionstogroup'] = 'このグループへの送信';
+$string['viewsourceportfolio1'] = 'オリジナルポートフォリオを表示する';
+$string['viewsourceportfolio_full'] = 'オリジナルポートフォリオ「 %s 」を表示する';
 $string['originalsubmissiondeleted'] = 'オリジナルポートフォリオ削除済み';
 $string['showsubmissions'] = '送信済みポートフォリオを表示する';
 $string['nosubmittedviewscollectionsyet1'] = 'このグループに送信されたポートフォリオはまだありません。';
@@ -225,6 +229,8 @@ $string['secreturldeleted'] = 'あなたのシークレットURLが削除され�
 $string['secreturlupdated'] = 'シークレットURLが更新されました。';
 $string['generatesecreturl'] = '「 %s 」の新しいシークレットURLを生成します。';
 $string['secreturls'] = 'シークレットURL';
+$string['secreturls_help'] = '<h1>シークレットURL</h1>
+<p>シークレットトークンを設定してログインせずにポートフォリオにアクセスできるようにします。シークレットURLは検索エンジンにインデックス化されません。</p>';
 $string['existingURLS'] = '既存のURL';
 $string['publicaccessandsecreturlnotallowed'] = 'あなたのインスティテューションまたはサイト管理者はパブリックポートフォリオおよびシークレットURLを無効にしています。';
 $string['existingsecreturlsnotavailable'] = 'ここに一覧表示されているあなたのシークレットURLは現在無効です。';
@@ -246,7 +252,7 @@ $string['alreadyinwatchlist'] = 'このページはすでにあなたのウォ�
 $string['attachedfileaddedtofolder'] = '添付ファイル「 %s 」があなたの「 %s 」フォルダに追加されました。';
 $string['date'] = '日時';
 $string['print'] = '印刷';
-$string['viewobjectionableunmark'] = 'ページ「 %s 」またはその中に好ましくないコンテンツが含まれていると報告されています。好ましくないコンテンツが含まれていない場合、あなたはボタンをクリックしてこの注意を取り除いた上で他の管理者に通知できます。';
+$string['viewobjectionableunmark'] = 'ページまたはその中に好ましくないコンテンツが含まれていると報告されています。好ましくないコンテンツが含まれていない場合、あなたはボタンをクリックしてこの注意を取り除いた上で他の管理者に通知できます。';
 $string['viewunobjectionablesubject'] = 'ページ %s が %s により好ましくないものではないとマークされました。';
 $string['viewunobjectionablebody'] = '% (%s) が %s により確認され好ましくないコンテンツは含まれていないとマークされました。';
 $string['updatewatchlistfailed'] = 'ウォッチリストの更新に失敗しました。';
@@ -261,6 +267,8 @@ $string['sharewith_help'] = '<h1>共有</h1><p>あなたのポートフォリオ
 $string['sharedbyme2'] = '私からの共有';
 $string['whosharewith'] = '誰と共有しますか?';
 $string['accesslist'] = 'アクセスリスト';
+$string['accesslist_help'] = '<h1>アクセスリスト</h1>
+<p>ポートフォリオを閲覧できる人またはグループのアクセスロール、日付およびコピーパーミッションです。</p>';
 $string['defaultaccesslistmessage1'] = 'あなた以外、あなたの選択されたポートフォリオを閲覧できません。アクセス権を与えるには人を追加してください。';
 $string['sharewithmygroups'] = 'マイグループと共有する';
 $string['sharewithmyinstitutions'] = 'マイインスティテューションと共有する';
@@ -278,6 +286,8 @@ $string['addaccessgroup'] = 'グループ「 %s 」へのアクセスを追加�
 $string['sharewithmaximum'] = 'あなたはポートフォリオを最大 %d 人またはグループで共有できます。';
 $string['shareallwithmaximum'] = 'あなたは選択されたポートフォリオを最大 %d 人またはグループで共有できます。';
 $string['submitconfirm1'] = 'あなたが「 %s 」を「 %s 」に送信した場合、コピーが作成されて評価のために送信されます。あなたはオリジナルのポートフォリオの編集を継続できます。しかし、あなたはリリースされるまで送信済みのコピーは編集できません。本当にあなたのポートフォリオを送信してもよろしいですか?';
+$string['submitconfirm2'] = 'あなたがこのポートフォリオをグループ「 %s 」に送信した場合、評価のためにコピーが作成されます。あなたはオリジナルのポートフォリオの作業を続行できます。送信されたコピーはリリースされるまで編集できません。';
+$string['submitconfirm3'] = 'ポートフォリオ「 %s 」をグループ「 %s 」に送信する';
 $string['portfoliosubmitted'] = 'ポートフォリオが送信されました。あなたは<a href="%s">あなたの送信を閲覧</a>できます。';
 $string['viewnotsubmitted'] = '現在、ポートフォリオは送信されていません。';
 $string['collectionviewsalreadysubmitted'] = 'このコレクション内のページはすでに送信されています: 「 %s 」
