@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-11-11 01:24:38 UTC
+ * @updated    2026-12-22 20:01:59 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -17,6 +17,7 @@ $string['admin'] = '管理者';
 $string['all'] = 'すべて';
 $string['analyzer'] = 'Elasticsearchアナライザ';
 $string['analyzerdescription1'] = 'デフォルト: %s';
+$string['analyzer_help'] = '<h1>Elasticsearchアナライザ</h1><p>使用するElasticsearchアナライザクラスを定義してください。</p>';
 $string['artefacttypes'] = 'アーティファクトタイプ';
 $string['artefacttypesdescription'] = 'あなたがインデックスに含めたいアーティファクトタイプをチェックしてください。階層定義されたアーティファクトタイプのみ有効です。あなたの変更を反映させるにはキュー内のアーティファクトをリセットしてください。';
 $string['artefacttypesmap'] = 'アーティファクトタイプ階層';
@@ -24,6 +25,7 @@ $string['artefacttypesmapdescription'] = 'それぞれのアーティファク�
 $string['atoz'] = 'A -> Z';
 $string['blogpost'] = '日誌エントリ';
 $string['bypassindexname'] = 'バイパスインデックス';
+$string['bypassindexname_help'] = '<h1>バイパスインデックス</h1><p>提供されている場合、Maharaはメインインデックスの代わりにこのインデックスにインデックスデータを読み込みます。</p>';
 $string['clusterconfig'] = 'クラスタ設定';
 $string['clusterstatus'] = 'クラスタステータス: %s';
 $string['cligetfailedqueuesizemessage'] = 'Elasticsearch 7のキューに 1 時間以上前の失敗したレコードがあります。';
@@ -35,8 +37,10 @@ $string['contains'] = '含む';
 $string['connectionerror'] = '接続エラー';
 $string['createdby1'] = '作成者: <a href="%s">%s</a>';
 $string['cronlimit'] = 'cronレコード制限';
+$string['cronlimit_help'] = '<h1>Cronレコード制限</h1><p>それぞれのcron実行時にキューからElasticsearchに送信されるレコードの最大数です。無制限にする場合、空白のままにするか、「0」に設定してください。</p>';
 $string['cronstatetitle'] = 'cronでインデクス作成する';
-$string['cronlocked'] = '現在、cronはキューのインデックスを作成しています。';
+$string['pluginconfig.cron_state_help'] = '<h1>cronでのインデックス化</h1><p>この設定を有効にした場合、cron実行時にキューに入っているアイテムがインデックス化されます。</p>';
+$string['cronlocked'] = '現在、Cronはキューをインデックス化しています。';
 $string['cronlockedsowillnotreset'] = 'cronがキューのインデックスを作成している間、あなたはインデックスをリセットできません。';
 $string['dateoldestfirst'] = '日付 (古い順)';
 $string['daterecentfirst'] = '日付 (新しい順)';
@@ -57,8 +61,26 @@ $string['forumtopic'] = 'フォーラムトピック';
 $string['Group'] = 'グループ';
 $string['host'] = 'ホスト';
 $string['hostdescription1'] = 'デフォルト: %s';
+$string['indexingpassword1'] = '書き込みパスワード';
+$string['indexingpassword_help'] = '<h1>書き込みパスワード</h1>
+<p>HTTP基本認証経由でElasticsearchインデックスに書き込むためのオプションのパスワード (読み取り用のパスワードと異なる場合) です。</p>
+<hr>
+<h2>詳細</h2>
+<p>Elasticsearchサーバがインデックスへの書き込みに異なる認証情報を必要とする場合、<code>config.php</code>でパスワードを設定してください。</p>
+<p>Elasticsearchはネイティブで認証を提供していないことに留意してください。これにはSearch Guard等のプラグインまたはプロクシが必要です。</p>
+<p>この設定はウェブインタフェースからは変更できません。あなたのconfig.phpファイルの次の設定変数に値を設定して変更できます:</p>
+<p><code>$cfg->plugin_search_elasticsearch_indexingpassword</code></p>';
 $string['indexingrunning'] = 'インデックス化cronジョブが動作しています。数分後、再度お試しください。';
 $string['indexingrunningtry'] = 'あなたが実際にcronが動作していないことを把握している場合、./mash search-reset-cron-lockをご覧ください。';
+$string['indexingusername1'] = '書き込みユーザ名';
+$string['indexingusername_help'] = '<h1>書き込みユーザ名</h1>
+<p>HTTP基本認証を介してElasticsearchインデックスに書き込むためのオプションのユーザ名です（読み取り用のユーザ名と異なる場合)。</p>
+<hr>
+<h2>詳細</h2>
+<p>Elasticsearchサーバがインデックスへの書き込みに異なる認証情報を必要とする場合、<code>config.php</code>でユーザ名を設定してください。</p>
+<p>Elasticsearchはネイティブで認証を提供していないことに留意してください。これにはSearch Guard等のプラグインまたはプロクシが必要です。</p>
+<p>この設定はウェブインタフェースからは変更できません。あなたのconfig.phpファイルの次の設定変数に値を設定して変更できます:</p>
+<p><code>$cfg->plugin_search_elasticsearch_indexingusername</code></p>';
 $string['indexname'] = 'インデックス名';
 $string['indexnamedescription1'] = 'デフォルト: %s';
 $string['indexstatusbad'] = 'インデックスステータス (%s): %s';
@@ -130,5 +152,7 @@ $string['requeue'] = '再度キューに追加する';
 $string['requeueitem'] = 'IDを入力してください。';
 $string['requeueinputfieldarialabel'] = '再度キューに追加するエントリのIDまたは複数ID (カンマ区切り) を入力してください。すべてを再度キューに追加するには空白のままにしてください。';
 $string['requeuebuttonarialabel'] = '%s エントリすべてまたはこのタイプで選択したIDを再度キューに追加する';
-$string['resetdescription'] = 'このテーブルではElasticsearchサーバに送信するため現在キューに入れられているそれぞれのタイプのレコード数を表示しています。アイテムは検索プラグインのcronタスクが実行されるたび (5分ごと) にElasticsearchサーバに送信されます。検索インデックスをリセット、すべてのレコードを削除、そしてレコードを再度キューに入れるには下のボタンをクリックしてください。';
+$string['resetdescription'] = '<p>次のテーブルはElasticsearchによりインデックスが作成されたレコードの数およびキューで待機中のレコードの数を示しています。レコードは検索プラグインのcronタスクが実行されるたびに (通常は5分ごと) Elasticsearchインデックスに送信されます。</p>
+<p>あなたは個々のタイプのレコードを再キューイングすることでインデックス全体をリセットする必要がなくなります。あなたが1レコードのみを再キューイングしたい場合、そのIDを入力してください。複数のレコードを再キューイングするにはIDをカンマで区切ってください。あるタイプのすべてのレコードを再キューイングする場合、IDを入力しないでください。</p>
+<p>下部の「インデックスをリセットする」ボタンを選択した場合、インデックス全体をリセットした後、すべてのレコードを削除して再キューイングします。大規模なサイトではこれに時間を要する場合があります。';
 $string['resetalltypes'] = 'インデックスをリセットする';

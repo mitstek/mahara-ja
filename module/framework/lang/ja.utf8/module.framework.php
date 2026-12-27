@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-09-20 23:00:31 UTC
+ * @updated    2026-12-22 18:19:23 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -21,6 +21,7 @@ $string['addpages'] = 'あなたがスマートエビデンスマップに表示
 $string['addframework'] = 'フレームワークを追加する';
 $string['frameworkupdated'] = 'フレームワークが更新されました。';
 $string['matrixfile'] = 'マトリクスファイル';
+$string['matrix_help'] = '<h1>マトリクスファイル</h1><p>JSONエンコードされたフレームワークを含む.matrixファイルです。</p>';
 $string['notvalidmatrixfile'] = 'これは有効な.matrixファイルではありません。';
 $string['matrixfilenotfound'] = '有効な.matrixファイルが選択されていません。';
 $string['invalidjson'] = 'これは有効な.matrixファイルではありません: JSONコンテンツを構文解析できません。';
@@ -40,7 +41,7 @@ $string['matrixpointupdated'] = 'スマートエビデンスが更新されま�
 $string['matrixpointinserted'] = 'スマートエビデンスが追加されました。';
 $string['standard'] = '標準';
 $string['standarddesc'] = 'このエビデンスに該当する標準を選択してください。あなたは標準を検索するためボックスに入力できます。';
-$string['annotationclash'] = 'この標準のページにはすでにアノテーションブロックがあります。';
+$string['annotationclash'] = 'この標準のページにはすでにアノテーションがあります。';
 $string['needtoactivate'] = 'アノテーションプラグインを有効にする必要があります。あなたのサイト管理者にご相談ください。';
 $string['studentannotation'] = 'アノテーション:';
 $string['assessment'] = '評価';
@@ -50,12 +51,12 @@ $string['partialcomplete'] = '標準に一部合致する';
 $string['completed'] = '標準に合致する';
 $string['usedincollections'] = 'コレクションで使用済み';
 $string['selfassess'] = '自己評価';
-$string['uploadframeworkdesc2'] = 'JSONエンコード済みの.matrixファイルをアップロードします。マークアップの例に関して<a href="https://git.mahara.org/mahara/mahara/-/blob/%s/test/behat/upload_files/example.matrix">Mahara git repository</a>、個別のコンポーネントの説明に関して<a href="%s">Maharaマニュアル</a>をご覧ください。';
+$string['uploadframeworkdesc2'] = 'JSONエンコード済みの.matrixファイルをアップロードしてください。マークアップの例に関して<a href="https://git.mahara.org/mahara/mahara/-/blob/%s/test/behat/upload_files/example.matrix">Mahara git repository</a>、個別のコンポーネントの説明に関して<a href="%s">Maharaマニュアル</a>をご覧ください。';
 $string['savematrix'] = 'マトリクスをアップロードする';
 $string['frameworkmissing'] = 'フレームワークは見つかりませんでした。';
 $string['activeframework'] = 'フレームワーク有効化';
 $string['displaystatusestitle'] = '評価ステータスを表示する';
-$string['displaystatusestitledetail'] = 'あなたが表示したい評価ステータスを決定してください。';
+$string['displaystatusestitledetail'] = '表示したい評価ステータスを決定してください。';
 $string['sumofstatuses'] = 'ステータス合計';
 $string['upgradeplugin'] = 'これらの設定を有効にするにはSmartEvidenceプラグインをアップグレードする必要があります。';
 $string['noannotation'] = 'ページ「 %s 」には標準エレメント「 %s 」のアノテーションがありません。';
@@ -63,10 +64,10 @@ $string['addannotation'] = '標準「 %s 」のアノテーションをページ
 $string['assessmenttypecount'] = '標準エレメントを含むページ数';
 $string['tabledesc'] = '以下、コレクションのスマートエビデンスマトリクスの構造です。';
 $string['standardbegin'] = '標準セクションの先頭';
-$string['uncollapsesection'] = '標準「 %s 」のテーブルセクションを表示するにはクリックしてください。';
+$string['uncollapsesection'] = '標準「 %s 」のテーブルセクションを表示するには選択してください。';
 $string['collapsespecific'] = '%s を折りたたむ';
 $string['collapseframework'] = 'スマートエビデンスフレームワークを折りたたむ';
-$string['collapsesection'] = '標準「 %s 」のテーブルセクションを秘匿するにはクリックしてください。';
+$string['collapsesection'] = '標準「 %s 」のテーブルセクションを秘匿するには選択してください。';
 $string['collapsedsection'] = 'この標準のテーブルセクションは秘匿されています。';
 $string['gonextpages'] = 'スマートエビデンスマトリクスのコレクションのページをさらに表示するには「次へ」ボタンをクリックしてください。';
 $string['goprevpages'] = 'スマートエビデンスマトリクスのコレクションの前のページを表示するには「前へ」ボタンをクリックしてください。';
@@ -78,40 +79,40 @@ $string['headercompletedcount'] = 'カラムヘッダ: 完了済み標準エレ�
 $string['headercountfor'] = 'カラムヘッダ: %s 標準エレメントを含むページ数';
 $string['headerpage'] = 'カラムヘッダ: ページタイトル';
 $string['headerrow'] = '行ヘッダ: 標準エレメント';
-$string['showelementdetails'] = '標準エレメント詳細を表示するにはクリックしてください。';
+$string['showelementdetails'] = '標準エレメント詳細を表示するには選択してください。';
 $string['statusdetail'] = 'ページ「 %s 」: %s';
 $string['copyframework'] = 'コピーするフレームワークを選択する';
 $string['copyexistingframework'] = '既存のフレームワークをコピーする';
 $string['editframework'] = '編集するフレームワークを選択する';
 $string['editsavedframework'] = '保存済みフレームワークを編集する';
 $string['editdescription1'] = '編集できるにはフレームワークが無効およびコレクションで現在使用されていない必要があります。';
-$string['editdescription2'] = 'フレームワークを編集する場合、あなたはそのフレームワークの保存済みデータを変更することになります。';
+$string['editdescription2'] = 'フレームワークを編集した場合、保存データが変更されます。';
 $string['copyframeworkdescription'] = 'あなたはインストール済みフレームワークすべてをコピーおよび新しいフレームワークファイルのベースとして使用できます。';
 $string['successmessage'] = 'あなたのフレームワークが送信されました。';
-$string['titledesc'] = 'タイトルは人がフレークワークを選択するためのドロップダウンメニューおよびスマートエビデンスページのタイトルとして表示されます。';
-$string['instdescription'] = 'このスマートエビデンスフレームワークを使用できるインスティテューションを選択してください。あなたは1つのインスティテューションに使用を制限することも、すべてのインスティテューションにアクセス許可することもできます。';
+$string['titledesc'] = 'タイトルは短くしてください。スマートエビデンスページおよびフレームワーク選択メニューに表示されます。';
+$string['instdescription'] = 'このスマートエビデンスフレームワークを使用できるインスティテューションを選択するか、すべてのインスティテューションがアクセスできるようにします。';
 $string['frameworktitle'] = 'あなたのフレームワークのタイトル';
 $string['defaultdescription'] = 'あなたのフレームワークの説明';
 $string['descriptioninfo'] = 'フレームワークを説明する詳細情報を記述してください。あなたはシンプルなHTMLを使用できます。';
 $string['selfassessed'] = '自己評価';
 $string['evidencestatuses'] = 'エビデンスステータス';
-$string['evidencedesc'] = 'フレームワークの一部がどのように完了しているか示す異なる状態に名称を付けてください。エビデンスの送信を示す「開始」を含む4つのオプションがあります。他の3つは評価ステータスです。';
+$string['evidencedesc'] = 'フレームワークの一部がどのように完了しているか示す異なる状態に名称を付けてください。次の4つのオプションがあります: エビデンスの送信を示す「開始」、他の3つは評価ステータスです。';
 $string['evidenceroles'] = 'エビデンスロール';
 $string['Begun'] = '開始';
 $string['Incomplete'] = '未完了';
 $string['Partialcomplete'] = '一部完了';
 $string['Completed'] = '完了';
 $string['standards'] = '標準';
-$string['shortnamestandard'] = '標準カテゴリの省略名です。半角100文字に制限されます。';
-$string['titlestandard'] = '標準カテゴリのタイトルです。半角255文字に制限されます。';
-$string['descstandard'] = 'この説明はあなたがスマートエビデンスページの標準にホバーした時に表示されます。あなたはシンプルなHTMLを使用できます。';
+$string['shortnamestandard'] = 'このカテゴリの短い名称です (最大半角100文字)。';
+$string['titlestandard'] = 'このカテゴリのタイトルです (最大半角255文字)。';
+$string['descstandard'] = 'スマートエビデンスページの標準にカーソルを合わせた際に表示される説明です。シンプルなHTMLがサポートされています。';
 $string['descstandarddefault'] = 'この標準カテゴリの説明';
 $string['standardid'] = '標準ID';
 $string['standardiddesc'] = 'ここでは整数を指定してください。';
 $string['standardiddesc1'] = 'この標準エレメントが属する標準を選択してください。';
 $string['standardelements'] = '標準エレメント';
 $string['standardelement'] = '標準エレメント';
-$string['standardelementdesc'] = 'この説明はあなたがスマートエビデンスページでこの標準エレメントにホバーした際に表示されます。これはあなたがこの標準を「アノテーション」ブロックで選択した場合にも表示されます。あなたはシンプルなHTMLを使用できます。';
+$string['standardelementdesc'] = 'スマートエビデンスページの標準にカーソルを合わせた際に表示される説明です。シンプルなHTMLがサポートされています。';
 $string['standardelementdefault'] = '標準エレメントの説明';
 $string['elementid'] = 'エレメントID';
 $string['elementiddesc'] = 'これはこの標準エレメントのIDです。階層を表示するため連続する数字が使用されます。';
@@ -132,9 +133,9 @@ $string['deletelast'] = '最後を削除する';
 $string['deleteall'] = 'すべてを削除する';
 $string['deleteallspecific'] = 'すべての %s を削除する';
 $string['deleteallstandardelements'] = 'すべての標準エレメントを削除する';
-$string['selfassesseddescription'] = 'スタッフメンバが評価を実施できるようにするか (デフォルト)、ポートフォリオ作成者も評価を実施できるようにするか選択してください。';
-$string['standardsdescription'] = 'あなたのフレームワークを分けるためのカテゴリを作成します。あなたは後で個別の標準エレメントおよびサブエレメントを標準カテゴリに割り当てできます。あなたは少なくとも1つのカテゴリを持つ必要があります。';
-$string['standardelementsdescription'] = '個別の標準エレメントを作成します 例) コンテンツに位置合わせできる記述子。必要であれば「親ID」オプションを使用して標準エレメントを階層順にできます。';
+$string['selfassesseddescription'] = '評価をスタッフに限定するか、ポートフォリオの作成者も自己評価できるようにするか選択してください。';
+$string['standardsdescription'] = 'あなたのフレームワークを構成するカテゴリを作成してください。あなたはそれぞれのカテゴリに個々の標準エレメントおよびサブエレメントを割り当てできます。少なくとも1つのカテゴリが必要です。';
+$string['standardelementsdescription'] = 'コンテンツを関連付けるできる個々の標準エレメント (記述子) を作成してください。必要に応じて「親エレメントID」オプションを使用してそれらを階層的に並べ替えてください。';
 $string['parentelementid'] = '親エレメントID';
 $string['parentelementdesc'] = '階層内でエレメントを現在の標準エレメントの下に置きたい場合、親として選択してください。';
 $string['jsondatanotsubmitted'] = 'あなたのフォームデータはデータベースに送信されませんでした。あなたが入力した情報を別のファイルに保存した後、フォームをリフレッシュして再度試すか、「アップロード」タブを使用して直接JSONをアップロードしてください。';

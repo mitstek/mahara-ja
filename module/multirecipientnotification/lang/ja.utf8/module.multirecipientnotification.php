@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-08-04 05:16:03 UTC
+ * @updated    2026-12-22 18:52:41 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -56,5 +56,5 @@ $string['clickformore'] = '(さらに情報を表示するには「Enter」を�
 $string['labelsearch'] = '検索';
 $string['labelall'] = 'すべて';
 $string['labelmessage'] = 'メッセージ';
-$string['multirecipientnotificationnotenabled'] = 'モジュール「multirecipientnotification」をインストールおよび有効化する必要があります。あなたが16.10.0より古いバージョンからMaharaをアップグレードしている場合、この部分を最初にアップグレードしてください。そして「管理メニュー」 → 「拡張機能」 → 「プラグイン管理」にアクセスしてモジュールがインストールおよび有効化されていることを確認してください。';
+$string['multirecipientnotificationnotenabled'] = 'モジュール「multirecipientnotification」をインストールおよび有効化する必要があります。あなたが16.10.0より古いバージョンからMaharaをアップグレードしている場合、この部分を最初にアップグレードしてください。そして「管理エリア」 → 「拡張機能」 → 「プラグイン管理」にアクセスしてモジュールがインストールおよび有効化されていることを確認してください。';
 $string['subject'] = '件名';
