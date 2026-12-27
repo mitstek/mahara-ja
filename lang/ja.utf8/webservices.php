@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-05-22 07:56:12 UTC
+ * @updated    2026-12-22 17:54:30 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -137,7 +137,7 @@ $string['institutionnameauthuser'] = '認証済みの人のインスティテュ
 $string['internal'] = '内部';
 $string['introduction'] = 'アカウント保持者の自己紹介';
 $string['isacollection'] = 'コレクションであるか否か';
-$string['iscollection'] = 'このMahara IDはコレクションを意味しますか?';
+$string['iscollection'] = 'このMahara IDがコレクションを表すかどうか示します。';
 $string['jabberusername'] = 'Jabber/XMPPユーザ名';
 $string['lastname'] = '人の姓';
 $string['launch_presentation_locale'] = '起動プレゼンテーションのLTIローカル';
@@ -167,7 +167,7 @@ $string['owneremailsubmitportfolio'] = '評価のためにポートフォリオ�
 $string['passwordvalid'] = '少なくとも半角英数字6文字にしてください。ユーザ名とは異なるものにしてください。';
 $string['personalwebsite'] = 'パーソナルウェブサイト';
 $string['plaintxtpassword'] = '任意の文字で構成されるプレインテキストパスワード';
-$string['portfoliogroup'] = 'ポートフォリオが属するグループ';
+$string['portfoliogroup'] = 'このポートフォリオが属するグループのIDです。';
 $string['portfolioowneremail'] = 'ポートフォリオオーナのメールアドレス';
 $string['portfolioshowaccess'] = 'ポートフォリオのトークンアクセスを含む';
 $string['portfolioownerid'] = 'ポートフォリオオーナのMahara ID';

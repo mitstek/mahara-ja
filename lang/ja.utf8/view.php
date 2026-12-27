@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-12-22 16:18:17 UTC
+ * @updated    2026-12-22 17:48:55 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -28,6 +28,9 @@ $string['managesharingfor'] = '「 %s 」の共有パーミッションを管理
 $string['managekeys'] = 'シークレットURLを管理する';
 $string['managekeysfor'] = '「 %s 」のシークレットURLを管理する';
 $string['sharingrulesfor'] = '「 %s 」の共有ルール';
+$string['shared_with'] = '共有対象';
+$string['shared'] = '共有';
+$string['shared_not'] = '共有なし';
 $string['next'] = '次へ';
 $string['back'] = '戻る';
 $string['title'] = 'ページタイトル';
@@ -640,21 +643,26 @@ $string['signoff'] = '承認';
 $string['signedoff'] = '承認';
 $string['verified'] = '検証';
 $string['verify'] = '検証';
+$string['verification'] = '検証';
 $string['signoffdetails'] = '承認詳細';
+$string['pagestatus'] = 'ページステータス';
 $string['signoffhelp'] = 'あなたが完了したページを表示します。';
 $string['signoffhelppage'] = 'あなたのすべてのエビデンス追加を終了した場合、このページを「承認」マークしてください。';
 $string['signoff_help'] = '<h1>承認</h1><p>この設定を有効にした場合、ポートフォリオオーナはこのページを承認して次のステップに進む準備ができたことを示せます。これはポートフォリオ完了ページのあるコレクションでの使用が最適です。</p>';
 $string['verify_help'] = '<h1>検証</h1><p>この設定を有効にした場合、マネージャはポートフォリオの完了の一環としてこのページを検証する必要があります。</p>';
 $string['signoffdesc1'] = 'ポートフォリオオーナはすべての要件を満たしていることを確認するため、それぞれのページに承認サインします。ポートフォリオ完了ページを含むコレクションでの使用が最適です。';
-$string['verifydesc2'] = 'ポートフォリオ完了手続きの一環としてマネージャがこのページを確認する必要があるかどうかを決定してください。';
+$string['verifydesc2'] = 'ポートフォリオ完了の一環としてマネージャがこのページを検証する必要があるかどうかを決定してください。';
 $string['signoffpagetitle'] = '承認ページ';
 $string['unsignoffpagetitle'] = '承認を削除する';
 $string['verifypagetitle'] = 'ページを検証する';
-$string['verifypagedesc'] = 'ポートフォリオのオーナがこのページすべての必要条件を満たしていると検証した場合、「Yes」を選択してください。検証せずにページに戻るには「No」を選択してください。';
+$string['verifypagedesc'] = 'ポートフォリオオーナはすべての要件を満たしていますか？あなたはこれを設定解除できません。';
 $string['signoffpageconfirm'] = 'この処理を実行してもよろしいですか?';
 $string['updatesignoff'] = 'ページ承認を更新する';
 $string['updateverify'] = 'ページ検証を更新する';
 $string['viewsignoffdetails'] = '承認詳細情報を表示する';
+$string['signoffpage'] = 'このページを承認する';
+$string['unsignoffpage'] = 'このページから承認を削除する';
+$string['verifypage'] = 'このページを検証する';
 $string['readyforverification'] = 'このページは検証準備を完了しています。';
 $string['signedoffbyondate'] = '%s がこのページを %s に承認しました。';
 $string['verifiedbyondate'] = '%s がこのページを %s に検証しました。';
@@ -688,9 +696,52 @@ $string['resources_support_desc'] = 'あなたの使用リソースおよび学�
 $string['learner_support'] = '学習者サポート';
 $string['learner_support_desc'] = 'この活動を達成するためにあなたが学習者をどのようにサポートしたか記述してください。';
 $string['supportupdatedfor'] = '「 %s 」更新完了';
+$string['index_help'] = '<h1>ポートフォリオ</h1>
+<h2>ページ</h2> <p>ページにはあなたが整理して他の人に提示するアーティファクトのセレクションが含まれています。これには次のようなものが含まれます:</p>
+<ul>
+<li>選択済みファイル</li>
+<li>レジュメ詳細</li>
+<li>テキスト (あなたが追加したコメント、インストラクションまたは説明)</li>
+<li>日誌エントリ</li>
+<li>ビデオおよびオーディオファイル</li>
+<li>外部ブログへのRSSフィード</li>
+<li>その他</li>
+</ul>
+<p>あなたは「コンテンツ」で収集したアーティファクトを必要な数のページで再利用できます。</p> 
+<h2>コレクション</h2>
+<p>コレクションとは互いにリンクされて同じアクセスパーミッションのある一連のページのことです。コレクションはいくつでも作成できますが、1つのページを複数のコレクションに設定できません。</p>
+<p>あなたはコレクションをゼロから作成することも、既存のコレクションをコピーすることもできます。あなた自身のコレクションでも、あなたがコピーできる他の人のコレクションでもコピーできます。</p> 
+<h2>送信</h2>
+<p>あなたが評価のために送信したポートフォリオは「送信済みポートフォリオを表示する」オプションを選択しない限り、デフォルトでは表示されません。</p>';
+$string['showsubmissions_help'] = '<h1>送信済みポートフォリオを表示する</h1>
+<p>あなたがこのオプションを選択した場合、評価のために送信したポートフォリオが表示されます。これには現在レビュー中で編集できないポートフォリオおよびリリース済みのポートフォリオが含まれます。</p>
+<p>あなたが後者をページまたはコレクションの設定で通常のポートフォリオに変換した場合、元のポートフォリオの代わりに編集して作業を継続できます。</p>';
+$string['blocks_help'] = '<h1>ページを編集する</h1>
+<p>これはあなたのページのプレビューです。変更は自動的に保存されます。「プラス」ボタン<span class="icon icon-add"></span>を使用して新しいセクションを追加した後、コンテンツタイプを選択してください。セクションをドラッグするか、キーボードを使用して並べ替えてください。</p>
+<p>あなたのページが他の人にどのように表示されるか確認するには「ページを表示する」ボタン<span class="icon icon-display"></span>を選択してください。編集に戻るには「編集]」ボタン<span class="icon icon-edit"></span>を選択してください。</p> 
+<h2>アクセシビリティレイアウト</h2>
+<p>あなたがアカウント設定でアクセシビリティレイアウトを有効にしている場合、すべてのセクションが全幅で表示された上でキーボードを使用して編集できます。セクションを移動したい場合、そのセクションに移動して「Enter」キーを押して選択した後、矢印キーを使用して移動してください。</p>';
 $string['share_help'] = '<h1>私からの共有</h1>
 <p>「共有」ボタンでアカウント保持者のアクセス権限を設定するか、ポートフォリオを公開することであなたのポートフォリオを他の人と共有できます。</p><p>「シークレットURL」ボタンでアカウントのない人のアクセスを設定してください。あなたのポートフォリオが検索エンジンで検索可能になることはありません。</p>';
 $string['editaccess_help'] = '<h1>共有</h1>
 <p>デフォルトではポートフォリオを閲覧できるのはあなただけです。ドロップダウンメニューの「共有対象」→「検索」からパブリック、登録済みアカウント保持者、インスティテューション、グループまたは個人と共有してください。</p>
 <p>オプションでアクセス日を設定して特定の期間に利用制限できます。アクセスルールは重複する可能性があるため、個人は複数のルールでアクセスできる場合があります。</p>
 <p><strong>例:</strong> Paulaさんが「The Portfolio Club」に参加している場合、今日個人アクセス権、そして明日グループアクセス権を付与することで両日にポートフォリオにアクセスできるようになります。</p>';
+$string['urls_help'] = '<h1>シークレットURL</h1>
+<p>あなたのポートフォリオをアカウントのない人と推測が難しいリンクで共有しましょう。メールに貼り付けるだけです。</p>';
+$string['sharedviews_help'] = '<h1>私への共有</h1>
+<p>以下、あなたに共有されているポートフォリオの一覧を示します:</p>
+<ul>
+<li>直接</li>
+<li>フレンドとして</li>
+<li>グループのメンバとして</li>
+<li>インスティテューションのメンバとして</li>
+<li>すべての登録者</li>
+<li>パブリック (シークレットURLを除く)</li>
+</ul>';
+$string['sharedviews.completionpercentage_help'] = '<h1>完了パーセンテージ</h1>
+<p>これはこのポートフォリオに含まれる「承認」が有効にされているページの全体的な完了パーセンテージです。</p>';
+$string['sharedviews.verification_help'] = '<h1>レビュー</h1>
+<p><span class="icon icon-checkbox-checked icon-unfilled text-success" role="presentation" aria-hidden="true"></span>: このポートフォリオの主ステートメントは確認を許可された人により確認されています。</p>
+<p><span class="icon icon-checkbox-unchecked icon-unfilled" role="presentation" aria-hidden="true"></span>: このポートフォリオの主ステートメントはまだ確認されていません。</p>
+<p><span class="icon icon-minus" role="presentation" aria-hidden="true"></span>: このポートフォリオに利用可能な主ステートメントはありません。</p>';

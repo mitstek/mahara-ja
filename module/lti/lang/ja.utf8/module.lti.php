@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-09-23 01:03:59 UTC
+ * @updated    2026-12-22 18:25:46 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -44,8 +44,8 @@ $string['noticenotenabled'] = 'LTI APIは有効にされて<b>いません</b>�
 $string['notconfigured'] = '現在、この活動は提出を許可していません。後で確認してください。';
 $string['notreadylabel'] = '準備未了';
 $string['oauthprotocolenabled'] = 'OAuthプロトコル有効';
-$string['parentauthforlti'] = '親認証局';
-$string['portfoliosubmittedforgrading1'] = 'あなたは評価のためにポートフォリオの<a href="%s">コピー</a>を %s に提出しました。';
+$string['parentauthforlti'] = '親認証方法';
+$string['portfoliosubmittedforgrading1'] = 'あなたは評価のためにポートフォリオ「 %s 」の<a href="%s">コピー</a>を %s に提出しました。';
 $string['portfoliosubmittedforgradingoriginaldelete'] = 'あなたは評価のために利用できないポートフォリオの<a href="%s">コピー</a>を %s に提出しました。';
 $string['portfoliosubmittedheader'] = 'ポートフォリオ提出済み';
 $string['readylabel'] = '準備完了';
@@ -61,7 +61,7 @@ $string['timesubmitted'] = '提出日時';
 $string['usernameexists1'] = 'ユーザ名「 %s 」はすでに存在します。';
 $string['viewsubmittedmessage1'] = '%s が「 %s 」を %s に提出しました。
 
-あなたのLMSで活動「 %s 」をクリックしてこの提出を評定してください。';
+あなたのLMSで活動「 %s 」を選択してこの提出を評定してください。';
 $string['viewsubmittedsubject1'] = '%s への評価提出';
 $string['webserviceauthdisabled'] = 'このインスティテューションのウェブサービス認証は有効にされていません。';
 $string['webserviceproviderenabled'] = '内向きのウェブサービスリクエスト許可';
