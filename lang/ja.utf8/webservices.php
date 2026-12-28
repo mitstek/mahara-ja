@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-12-22 17:54:34 UTC
+ * @updated    2026-12-28 16:59:50 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -133,6 +133,7 @@ $string['institution'] = 'Maharaインスティテューション';
 $string['institutiondisplayname'] = 'インスティテューション表示名';
 $string['institutioncontextauthuser'] = '認証済みの人のインスティテューションコンテクスト';
 $string['institutionforctrlgroups'] = 'Maharaインスティテューション - API管理グループに必要です。';
+$string['institutionid'] = 'MaharaインスティテューションID';
 $string['institutionnameauthuser'] = '認証済みの人のインスティテューションフルネームコンテクスト';
 $string['internal'] = '内部';
 $string['introduction'] = 'アカウント保持者の自己紹介';
@@ -194,6 +195,9 @@ $string['sitename'] = 'サイト名';
 $string['siteurl'] = 'サイトURL';
 $string['skypeusername'] = 'Skypeユーザ名';
 $string['socialprofilevalid'] = 'ソーシャルプロファイルにはタイプおよびURL両方の入力が必要です。';
+$string['sortby'] = '並べ替え:';
+$string['sortdirection'] = '並べ替えの方向';
+$string['sortdirectiondesc'] = '降順で並べ替える';
 $string['storagequota'] = 'オプションストレージクオータ';
 $string['streetaddress'] = '人の番地';
 $string['studentid'] = '学生の任意のIDコードナンバ';
@@ -213,6 +217,7 @@ $string['user_id'] = '人のLTI ID';
 $string['useraddress'] = '人の住所';
 $string['userfavs'] = 'アカウント保持者のお気に入り';
 $string['userid'] = 'アカウント保持者のID';
+$string['useridentifier'] = 'アカウント保持者のユニークID';
 $string['useridsort'] = 'IDで並べ替えます: 昇順 [asc] または降順 [desc]';
 $string['username'] = 'アカウント保持者のユーザ名';
 $string['usernamesubmitportfolio'] = '評価のためにポートフォリオを送信する人のユーザ名';

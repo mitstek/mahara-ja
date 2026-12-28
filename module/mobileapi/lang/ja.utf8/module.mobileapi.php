@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-05-22 03:51:29 UTC
+ * @updated    2026-12-28 16:46:41 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -41,3 +41,6 @@ $string['clientnotspecified'] = '(不明)';
 $string['generateusertoken'] = 'アプリアクセストークンを生成する';
 $string['appaccessrevoked'] = 'アクセス取り消し済み';
 $string['redirecting_mobile_token'] = 'あなたをMaharaモバイルにリダイレクトします。';
+$string['enablemobileapimodule'] = 'モバイルAPIモジュールを有効にする';
+$string['enablemobileapimodulemessage'] = 'このウェブサービス機能は有効にされていません。詳細はあなたのサイト管理者にお問い合わせください';
+$string['enablemobileapimodulemessagelink'] = 'サイト管理者は「拡張機能管理 > プラグイン管理 > モジュール/MaharaモバイルAPI」に移動した後、次が必要です: %s';

@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-12-22 20:01:59 UTC
+ * @updated    2026-12-28 17:13:21 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -83,6 +83,10 @@ $string['indexingusername_help'] = '<h1>書き込みユーザ名</h1>
 <p><code>$cfg->plugin_search_elasticsearch_indexingusername</code></p>';
 $string['indexname'] = 'インデックス名';
 $string['indexnamedescription1'] = 'デフォルト: %s';
+$string['indexname_help'] = '<h1>インデックス名</h1>
+<p>サイトが使用するElasticsearchインデックスの名称です。複数のMaharaサイト間でElasticsearchクラスタを共有している場合、または「バイパスインデックス」設定を使用して再インデックスを作成した場合を除き、これを変更する必要はほとんどありません。あなたがこれを変更する場合、「すべてのインデックスを保存およびリセットする」ボタンを使用して新しいインデックスを作成してください。</p>
+<p>この設定はウェブインタフェースからは変更できません。あなたのconfig.phpファイルの次の設定変数に値を設定して変更できます:</p>
+<p><code>$cfg->plugin_search_elasticsearch_indexname</code></p>';
 $string['indexstatusbad'] = 'インデックスステータス (%s): %s';
 $string['indexstatusunknown'] = '現在のインデックス「 %s 」のステータスはHTTPレスポンス「 %s 」のため不明です。';
 $string['license'] = 'ライセンス';
@@ -102,6 +106,8 @@ $string['owner'] = 'オーナ';
 $string['page'] = 'ページ';
 $string['pages'] = 'ページ';
 $string['pagetitle'] = '検索';
+$string['passwordreading'] = '読み取り用パスワード';
+$string['password_help'] = '<h1>読み取り用パスワード</h1><p><code>config.php</code>でElasticsearch 7 HTTP基本認証用の任意のパスワードを設定してください。</p>';
 $string['passwordlength'] = '(パスワード長: %s)';
 $string['person'] = '人';
 $string['pluginstatus'] = 'プラグインステータス: %s';
@@ -119,6 +125,7 @@ $string['record'] = 'レコード';
 $string['records'] = 'レコード';
 $string['relevance'] = '関連性';
 $string['replicashards'] = 'レプリカシャード';
+$string['replicashards_help'] = '<h1>レプリカシャード</h1><p>作成するシャードレプリカの数です。ノードが1つしかない場合、これを「0」に設定してください。</p>';
 $string['reset'] = 'リセット';
 $string['resetallindexes1'] = '検索インデックスを削除および再作成する';
 $string['resetdescription1'] = 'このテーブルでは現在Elasticsearchサーバに送信されるキューにあるそれぞれのタイプのレコード数およびすでにインデックスに登録されているレコード数を表示しています。あなたはIDで個別に再度キューに追加できます。または特定のタイプのインデックスにあるものすべてを再度キューへ追加もできます。アイテムは検索プラグインのcronタスクが実行されるたび (5分ごと) にElasticsearchサーバに送信されます。下部の「すべてのインデックスをリセットする」ボタンをクリックした場合、このページの設定変更が保存されて<strong>全体の</strong>検索インデックスがリセットされます。そして、すべてのレコードが削除されて再度キューに追加されます。大規模なインスタンスではかなりの時間を要する場合があります。個別のタイプを再度キューに追加してより的を絞ったリセットを試みてください。';
@@ -132,12 +139,14 @@ $string['schemedescription1'] = 'デフォルト: %s';
 $string['searchpagetitle'] = '人およびコンテンツを検索する';
 $string['servererror'] = 'サーバへの接続時にエラーが発生しました: %s';
 $string['shards'] = 'シャード';
+$string['shards_help'] = '<h1>シャード</h1><p>インデックスに作成するシャードの数です。</p>';
 $string['sortby'] = '並べ替え';
 $string['systemmessage'] = 'システムメッセージ:';
 $string['tags'] = 'タグ';
 $string['tagsonly'] = 'タグのみ';
 $string['Text'] = 'テキスト';
 $string['types'] = 'Elasticsearchタイプ';
+$string['types_help'] = '<h1>Elasticsearchタイプ</h1><p>インデックスを作成する要素のリストを定義してください。例えばアーティファクトおよびグループコンテンツ、さらにイベントログ等です。</p>';
 $string['typesdescription1'] = 'デフォルト: %s';
 $string['unassignedshards'] = '未割り当てシャード: %s';
 $string['usedonpage'] = '使用ページ';
@@ -156,3 +165,7 @@ $string['resetdescription'] = '<p>次のテーブルはElasticsearchによりイ
 <p>あなたは個々のタイプのレコードを再キューイングすることでインデックス全体をリセットする必要がなくなります。あなたが1レコードのみを再キューイングしたい場合、そのIDを入力してください。複数のレコードを再キューイングするにはIDをカンマで区切ってください。あるタイプのすべてのレコードを再キューイングする場合、IDを入力しないでください。</p>
 <p>下部の「インデックスをリセットする」ボタンを選択した場合、インデックス全体をリセットした後、すべてのレコードを削除して再キューイングします。大規模なサイトではこれに時間を要する場合があります。';
 $string['resetalltypes'] = 'インデックスをリセットする';
+$string['servernotrunning'] = 'サーバが稼働していないか、アクセスできません。';
+$string['cronset'] = 'cronは今後15分以内に実行される予定です。';
+$string['primaryshardsunassigned'] = '1つまたはそれ以上のプライマリシャードが割り当てられていないため、一部のデータが利用できません。これはシャードが割り当てられている間、クラスタ起動時に短時間発生する可能性があります。';
+$string['replicashardsunassigned'] = 'すべてのプライマリシャードが割り当てられていますが、1つまたはそれ以上のレプリカシャードが割り当てられていません。ノードに障害が発生した場合、修復されるまで一部のデータが利用できなくなる可能性があります。';

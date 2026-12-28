@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-12-22 18:19:23 UTC
+ * @updated    2026-12-28 16:40:24 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -16,6 +16,7 @@ defined('INTERNAL') || die();
 $string['Framework'] = 'スマートエビデンスフレームワーク';
 $string['frameworknav'] = 'スマートエビデンス';
 $string['frameworks'] = 'インストール済みフレームワーク';
+$string['frameworksdesc1'] = 'このサイトで利用可能な管理フレームワークです。';
 $string['taskscompleted'] = 'タスク完了';
 $string['addpages'] = 'あなたがスマートエビデンスマップに表示させたい場合、さらにこのコレクションにページを追加してください。';
 $string['addframework'] = 'フレームワークを追加する';
@@ -46,6 +47,7 @@ $string['needtoactivate'] = 'アノテーションプラグインを有効にす
 $string['studentannotation'] = 'アノテーション:';
 $string['assessment'] = '評価';
 $string['assessments'] = '評価';
+$string['begun'] = '評価準備完了';
 $string['incomplete'] = '標準に合致しない';
 $string['partialcomplete'] = '標準に一部合致する';
 $string['completed'] = '標準に合致する';
@@ -149,3 +151,7 @@ $string['missingrecordsdb'] = 'データベースに次のレコードが見つ�
 $string['delete'] = '%s を削除する';
 $string['everyone'] = 'すべての人';
 $string['selfassessmatrixfileneedsstudentrole'] = 'バージョン2の自己評価フレームワークでは「学生」ロールが定義されている必要があります。自己評価を機能させるため、このロールには「title:Student」および「mahara_roles:["member"]」を含む必要があります。';
+$string['Any'] = 'すべて';
+$string['frameworkeditalertwarning'] = 'このフレームワークはポートフォリオで使用されます。あなたが変更を加えた場合、ポートフォリオに影響して新しい情報が表示されます。本当に続けてもよろしいですか?';
+$string['frameworkeditwarning'] = 'あなたはポートフォリオで使用されているフレームワークを編集しています。あなたがこのフォームで実施した変更はそれらのポートフォリオに反映されます。小さな変更であれば問題ありません。しかし、より大きな変更を加える場合、代わりにフレームワークをコピーすることの検討をお勧めします。';
+$string['frameworkinactivenotice'] = 'このフレームワークは現在無効です。';
