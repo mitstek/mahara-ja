@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-09-23 00:59:04 UTC
+ * @updated    2026-12-28 16:09:07 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -50,7 +50,7 @@ $string['tagssideblockmaxtags'] = 'クラウド内の最大タグ数';
 $string['tagssideblockmaxtags_help'] = '<h1>クラウド内の最大タグ数</h1><p>あなたのタグクラウドに表示するタグの最大数です。</p>';
 $string['enablemultipleblogs1'] = '複数日誌';
 $string['accountprefs.multipleblogs_help'] = '<h1>複数日誌</h1><p>デフォルトではあなたはサイトに1つの日誌を持てます。複数日誌を有効にした場合、タグの使用だけではなく、あなたのコンテンツをより簡単に整理できるようになります。</p>';
-$string['groupsideblocklabels_help'] = '<h1>次でラベル付けされたグループのみ表示する</h1><p>選択されたラベルのグループのみダッシュボードに表示されます。</p>';
+$string['groupsideblocklabels_help'] = '<h1>ラベル付けされたグループのみ表示する</h1><p>選択されたラベルのグループのみダッシュボードに表示されます。</p>';
 $string['hiderealname'] = '実名を秘匿する';
 $string['ANY.hiderealname_help'] = '<h1>実名を秘匿する</h1><p>あなたがプロファイル情報に表示名を設定および他の人に姓名で探されたくない場合、このオプションを使用してください。</p>';
 $string['showhomeinfo2'] = 'ダッシュボード情報';

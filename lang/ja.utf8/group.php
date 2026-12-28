@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-11-29 22:59:04 UTC
+ * @updated    2026-12-28 16:08:24 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -455,7 +455,7 @@ $string['addgrouplabel1'] = 'パーソナルグループラベルを管理する
 $string['addgrouplabeldescription1'] = '<p>このグループにあなただけに表示されるラベルを1つまたはそれ以上追加してください。ラベルでグループをフィルタリングして、このページ、ダッシュボードおよびあなたのプロファイルページに一部のみを表示します。</p><p>あなたはラベルの前にある「<strong>x</strong>」を選択して選択済みグループからラベルを削除できます。</p>';
 $string['addgrouplabelfilter'] = 'グループラベルフィルタ「 %s 」を追加する';
 $string['addlabel1'] = 'ラベルを追加または削除する';
-$string['displayonlylabels'] = '次でラベル付けされたグループのみ表示する';
+$string['displayonlylabels'] = 'ラベル付けされたグループのみ表示する';
 $string['filterbygrouplabel'] = 'ラベルでフィルタする';
 $string['grouplabelnotmember'] = '現在、あなたはこのグループのメンバではありません。ページをリフレッシュしてください。';
 $string['grouplabeladded'] = 'グループラベルが追加されました。';

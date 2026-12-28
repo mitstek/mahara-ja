@@ -5,7 +5,7 @@
  * @subpackage lang (Japanese)
  * @translator Mitsuhiro Yoshida (https://mitstek.com/)
  * @started    2008-01-19 11:25:00 UTC
- * @updated    2026-12-22 17:48:55 UTC
+ * @updated    2026-12-28 16:35:36 UTC
  * @license    https://www.gnu.org/licenses/gpl-3.0.html GNU GPL version 3 or later
  * @copyright  For copyright information on Mahara, please see the README file distributed with this software.
  *
@@ -50,7 +50,16 @@ $string['startdatemustbebeforestopdate'] = '開始日は終了日の前に設定
 $string['newstopdatecannotbeinpast'] = '「 %s 」へのアクセス終了日には過去の日付を設定できません。';
 $string['newstartdatemustbebeforestopdate'] = '「 %s 」へのアクセス開始日は終了日の前に設定してください。';
 $string['unrecogniseddateformat'] = '認識できない日付フォーマット';
+$string['accessurl.allowcomments_help'] = '<h1>コメントを許可する</h1><p>オーナであるあなたを含めすべての人に対してページレベルのコメントを有効または無効にします。</p>
+<ul>
+<li>On: アクセス権のある人は誰でもページにコメントを残せます。</li>
+<li>Off: 誰もページにコメントを残せません。</li>
+</ul>
+<p>注意：ページ上の各アーティファクト（ファイルなど）には、独自のコメント設定があり、所有者であるあなたが個別に管理します。</p>
+<p>例外: チュータは評価のために自分のグループに送信されたページに引き続きコメントできます。</p>';
+$string['editaccess.allowcomments_help'] = '<h1>コメントを許可する</h1><p>人がコメントを残せるようにします。</p>';
 $string['allowcomments'] = 'コメントを許可する';
+$string['accessurl.approvecomments_help'] = '<h1>コメントをモデレートする</h1><p>あなたが承認するまでページおよびアーティファクトに対するコメントはあなたにのみ表示されます。ログインしていない人からのコメントは常にモデレーションキューに入れられた上であなたの承認が必要となります。</p>';
 $string['ownerformat'] = '氏名表示フォーマット';
 $string['ownerformat_help'] = '<h1>氏名表示フォーマット</h1><p>他の人があなたのポートフォリオ閲覧時に確認できる表示名を選択してください。</p>';
 $string['createtags'] = 'タグから作成する';
@@ -162,6 +171,7 @@ $string['Views'] = 'ページ';
 $string['portfolio'] = 'ポートフォリオ';
 $string['portfolios'] = 'ポートフォリオ';
 $string['nportfolios'] = '%s ポートフォリオ';
+$string['last_updated'] = '最終更新日時';
 $string['Viewscollections1'] = 'ポートフォリオ';
 $string['Viewscollections2'] = 'ポートフォリオ';
 $string['viewsubmittedtogroup1'] = 'このポートフォリオは<a href="%s">%s</a>に送信されました。';
@@ -201,6 +211,7 @@ $string['viewsourceportfolio_full'] = 'オリジナルポートフォリオ「 %
 $string['originalsubmissiondeleted'] = 'オリジナルポートフォリオ削除済み';
 $string['showsubmissions'] = '送信済みポートフォリオを表示する';
 $string['nosubmittedviewscollectionsyet1'] = 'このグループに送信されたポートフォリオはまだありません。';
+$string['nosubmissionmembers'] = 'グループに提出がないメンバはいません。';
 $string['nosubmissionsfrom'] = 'グループに送信していないメンバ';
 $string['submittogroup1'] = 'このグループにポートフォリオを送信する';
 $string['yoursubmissions'] = 'あなたの送信';
@@ -300,13 +311,18 @@ $string['collectionsubmissionexceptiontitle'] = 'コレクションを送信で�
 $string['collectionsubmissionexceptionmessage'] = '以下の理由からこのコレクションを送信できません:';
 $string['cantsubmitcopyfailed'] = 'このポートフォリオのコピーを作成できませんでした。何も送信されていません。';
 $string['cantsubmitemptycollection'] = 'このコレクションにはページが含まれていません。';
+$string['cantsubmitneedgrouporsubmittedhost1'] = '送信はグループまたは学習管理システムの活動に実行される必要があります。';
 $string['submittedtimetitle'] = '- 送信日時 %s';
 $string['viewsubmissionexceptiontitle'] = 'ページを送信できませんでした。';
 $string['viewsubmissionexceptionmessage'] = '以下の理由からこのページを送信できません:';
 $string['submitviewtogroup'] = '評価のため「 %s 」を「 %s 」に送信する';
+$string['submit_view_for_assessment'] = '「 %s 」を評価のために提出する';
 $string['cantsubmitviewtogroup'] = 'あなたは評価を目的としてこのページをこのグループに送信できません。';
 $string['cantsubmitcollectiontogroup'] = 'あなたはこのコレクションを送信できません。';
 $string['cantsubmittogroup'] = 'あなたはこのグループに送信できません。';
+$string['cantdeleteview1'] = 'あなたにはこのページを削除するパーミッションがありません。';
+$string['cantdeleteviewgroup'] = 'グループが編集期間外であるため、あなたはこのページを削除できません。';
+$string['cantdeleteviewgroupmember'] = 'あなたには必要なグループメンバシップがないため、このページを削除できません。';
 $string['cantdeleteviewsubmission'] = '評価中のため、あなたはこのページを削除できません。';
 $string['cantdeleteviewsubmitted'] = '評価のために送信されているため、あなたはこのページを削除できません。';
 $string['delete_view'] = 'ページを削除する';
@@ -470,6 +486,8 @@ $string['allowcopying'] = 'コピーを許可する';
 $string['accessurl.template_help'] = '<h1>コピーを許可する</h1><p>あなたが選択したポートフォリオにアクセスできる人は独自のコピーを作成できます。</p>';
 $string['editaccess.template_help'] = '<h1>コピーを許可する</h1><p>あなたが選択したポートフォリオにアクセスできる人は独自のコピーを作成できます。</p>';
 $string['retainviewrights2'] = 'ポートフォリオのコピー時にアクセスを保持する';
+$string['retainviewrights_help'] = '<h1>コピーされたポートフォリオの閲覧アクセスを保持する</h1><p>選択したポートフォリオのいずれかを誰かがコピーした場合、あなたはすぐにそのポートフォリオにアクセスできるようになります。ポートフォリオのオーナは後からそのアクセス権を取り消せます。</p>';
+$string['retainviewrightsgroup_help'] = '<h1>コピーされたポートフォリオの閲覧アクセスを保持する</h1><p>選択したポートフォリオのいずれかを誰かがコピーした場合、このグループのメンバはすぐにそのポートフォリオにアクセスできるようになります。ポートフォリオのオーナは後からそのアクセス権を取り消せます。</p>';
 $string['choosetemplatepageandcollectiondescription1'] = '<p>テンプレートとして使用するポートフォリオを検索してください。タイトルの選択でページをプレビューしてください。「ページをコピーする」または「コレクションをコピーする」を選択してコピーした後、編集を開始してください。</p>';
 $string['choosetemplategrouppageandcollectiondescription'] = '<p>あなたの現在のグループのメンバとしてテンプレートとして使用するポートフォリオを検索してください。タイトルの選択でページをプレビューしてください。「ページをコピーする」または「コレクションをコピーする」を選択してコピーした後、編集を開始してください</p><p><strong>注意:</strong>現在、グループは日誌、日誌エントリ、プランおよびレジュメ情報のコピーを作成できません。</p>';
 $string['choosetemplateinstitutionpageandcollectiondescription'] = '<p>インスティテューションポートフォリオのテンプレートとして使用するポートフォリオを検索してください。タイトルの選択でページをプレビューしてください。「ページをコピーする」または「コレクションをコピーする」を選択してコピーした後、編集を開始してください</p><p><strong>注意:</strong>現在、インスティテューションは日誌、日誌エントリ、プランおよびレジュメ情報のコピーを作成できません。</p>';
@@ -500,6 +518,8 @@ $string['editaccess.copynewuser_help'] = '<h1>新しいアカウントにコピ�
 $string['copyfornewmembers'] = '新しいインスティテューションメンバにコピーする';
 $string['copyfornewmembers_help'] = '<h1>新しいインスティテューションメンバにコピーする</h1><p>インスティテューション「 %s 」のすべての新しいメンバに選択したポートフォリオのパーソナルコピーを自動的に作成します。これらのメンバが必要に応じて選択したポートフォリオをコピーできるように一般的なコピーを許可してください。</p>';
 $string['copyfornewgroups'] = '新しいグループにコピーする';
+$string['editaccess.copyfornewgroups_help'] = '<h1>新しいグループにコピーする</h1><p>選択したグループタイプのすべての新しいグループに選択したポートフォリオのコピーを作成します。</p>';
+$string['accessurl.copyfornewgroups_help'] = '<h1>新しいグループにコピーする</h1><p>選択したグループタイプのすべての新しいグループに選択したポートフォリオのコピーを作成します。</p>';
 $string['owner'] = 'オーナ';
 $string['Owner'] = 'オーナ';
 $string['owners'] = 'オーナ';
@@ -581,6 +601,7 @@ $string['textbox1'] = 'ノート';
 $string['image'] = 'イメージ';
 $string['addcontent'] = 'コンテンツを追加する';
 $string['theme'] = 'テーマ';
+$string['theme_help'] = '<h1>テーマ</h1><p>ページのテーマを選択してください。</p>';
 $string['lockblocks1'] = 'セクションの削除を防ぐ';
 $string['lockblocks_help'] = '<h1>セクションの削除を防ぐ</h1><p>あなｔがページを編集する際にセクションが削除されないようにできます。あなたはセクションの位置およびサイズを引き続き変更できます。あなたは必要に応じてセクションを削除できるようこの設定はいつでも変更できます。</p>';
 $string['lockblocksinstitution_help'] = '<h1>セクションの削除を防ぐ</h1><p>あなｔがページを編集する際にセクションが削除されないようにできます。あなたはセクションの位置およびサイズを引き続き変更できます。あなたは必要に応じてセクションを削除できるようこの設定はいつでも変更できます。</p>';
@@ -646,6 +667,9 @@ $string['verify'] = '検証';
 $string['verification'] = '検証';
 $string['signoffdetails'] = '承認詳細';
 $string['pagestatus'] = 'ページステータス';
+$string['notsignedoff'] = 'まだ承認されていません。';
+$string['notverified'] = 'まだ検証されていません。';
+$string['verifynotyetpossible'] = 'ページを最初に承認する必要があるため、まだ検証できません。';
 $string['signoffhelp'] = 'あなたが完了したページを表示します。';
 $string['signoffhelppage'] = 'あなたのすべてのエビデンス追加を終了した場合、このページを「承認」マークしてください。';
 $string['signoff_help'] = '<h1>承認</h1><p>この設定を有効にした場合、ポートフォリオオーナはこのページを承認して次のステップに進む準備ができたことを示せます。これはポートフォリオ完了ページのあるコレクションでの使用が最適です。</p>';
@@ -656,6 +680,9 @@ $string['signoffpagetitle'] = '承認ページ';
 $string['unsignoffpagetitle'] = '承認を削除する';
 $string['verifypagetitle'] = 'ページを検証する';
 $string['verifypagedesc'] = 'ポートフォリオオーナはすべての要件を満たしていますか？あなたはこれを設定解除できません。';
+$string['signoffpagedesc1'] = 'すべての要件を満たした上であなたのエビデンスの追加を完了しましたか?';
+$string['remove_signoff_with_verify_desc'] = '承認を削除してもよろしいですか? これにより承認も削除されます。';
+$string['remove_signoff_only_desc'] = 'このページから承認を削除してもよろしいですか?';
 $string['signoffpageconfirm'] = 'この処理を実行してもよろしいですか?';
 $string['updatesignoff'] = 'ページ承認を更新する';
 $string['updateverify'] = 'ページ検証を更新する';
@@ -679,9 +706,13 @@ $string['activity_info_fieldset'] = '活動情報';
 $string['activity_info_title'] = '活動説明';
 $string['activity_info_desc'] = '学習者が到達すべき活動を記述してください。これはページタイトルの長いバージョンです。';
 $string['activity_info_subject'] = '件名';
+$string['activity_info_subject_help'] = '<h1>件名</h1><p>この活動に最も適した件名を選択してください。</p>';
 $string['activity_info_supervisor'] = '担当スタッフ';
+$string['activity_info_activity_info_supervisor_help'] = '<h1>担当スタッフ</h1><p>この活動を担当するグループチュータまたはグループ管理者を選択してください。</p>';
 $string['activity_info_start_date'] = '開始日';
 $string['activity_info_end_date'] = '終了日';
+$string['activity_info_start_date_help'] = '<h1>開始日</h1><p>学習者がこの活動で作業を開始する日付を選択してください。</p>';
+$string['activity_info_end_date_help'] = '<h1>終了</h1><p>学習者がこの活動を完了する予定の日付を選択してください。</p>';
 $string['activity_info_achievement_levels'] = '達成レベル';
 $string['activity_info_achievement_levels_desc'] = 'この特定の活動に対する達成レベルを定義してください。';
 $string['activity_info_achievement_level'] = 'レベル %s';
@@ -745,3 +776,4 @@ $string['sharedviews.verification_help'] = '<h1>レビュー</h1>
 <p><span class="icon icon-checkbox-checked icon-unfilled text-success" role="presentation" aria-hidden="true"></span>: このポートフォリオの主ステートメントは確認を許可された人により確認されています。</p>
 <p><span class="icon icon-checkbox-unchecked icon-unfilled" role="presentation" aria-hidden="true"></span>: このポートフォリオの主ステートメントはまだ確認されていません。</p>
 <p><span class="icon icon-minus" role="presentation" aria-hidden="true"></span>: このポートフォリオに利用可能な主ステートメントはありません。</p>';
+$string['grouplabels_help'] = '<h1>ラベル付けされたグループのみ表示する</h1><p>選択されたラベルのグループのみダッシュボードに表示されます。</p>';
